@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Morifis / 森守り — Hakumai studio</title>
-  <meta name="description" content="Morifis（森守り／もりふぃす）は、しずかな森を守るやさしい防衛ストラテジー。森をひらき、小さな仲間とともに森の「こもれび石」を守りぬく。iOS / Android / Web で配信中。">
-  <meta property="og:title" content="Morifis / 森守り">
-  <meta property="og:description" content="しずかな森を守る、やさしい防衛ストラテジー。iOS / Android / Web で配信中。">
+  <title>Morifis（森守り）｜森をひらいて守るタワーディフェンス・ブラウザで無料プレイ</title>
+  <meta name="description" content="マナで森をひらき、目覚めた仲間を育てて、侵入者からこもれび石を守るタワーディフェンス。ひらく場所で敵の通り道が変わる。ブラウザですぐ無料で遊べて、iOS・Android でも配信中。">
+  <meta property="og:title" content="Morifis（森守り）｜森をひらいて守るタワーディフェンス">
+  <meta property="og:description" content="マナで森をひらき、目覚めた仲間を育てて、侵入者からこもれび石を守るタワーディフェンス。ひらく場所で敵の通り道が変わる。ブラウザですぐ無料で遊べて、iOS・Android でも配信中。">
   <meta property="og:image" content="https://hakumai-studio.com/assets/morifis/intro-poster.jpg">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://hakumai-studio.com/morifis/">
@@ -14,8 +14,8 @@
   <meta property="og:site_name" content="Hakumai studio">
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Morifis / 森守り">
-  <meta name="twitter:description" content="しずかな森を守る、やさしい防衛ストラテジー。iOS / Android / Web で配信中。">
+  <meta name="twitter:title" content="Morifis（森守り）｜森をひらいて守るタワーディフェンス">
+  <meta name="twitter:description" content="マナで森をひらき、目覚めた仲間を育てて、侵入者からこもれび石を守るタワーディフェンス。ひらく場所で敵の通り道が変わる。ブラウザですぐ無料で遊べて、iOS・Android でも配信中。">
   <meta name="twitter:image" content="https://hakumai-studio.com/assets/morifis/intro-poster.jpg">
   <link rel="alternate" hreflang="ja" href="https://hakumai-studio.com/morifis/">
   <link rel="alternate" hreflang="en" href="https://hakumai-studio.com/morifis/en/">
@@ -213,6 +213,13 @@
     }
     .button.primary .play-dot { background: var(--forest-deep); }
 
+    .hero-watch {
+      display: inline-block; margin-top: 18px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 13.5px; font-weight: 700;
+      text-decoration: underline; text-underline-offset: 4px;
+    }
+    .hero-watch:hover { color: #fff; }
     .hero-note {
       margin-top: 30px;
       color: rgba(255, 255, 255, 0.62);
@@ -659,12 +666,15 @@
     "@type": "VideoGame",
     "name": "Morifis",
     "alternateName": ["森守り", "もりふぃす"],
-    "description": "しずかな森を守る、やさしい防衛ストラテジー。マナで森をひらき、目覚めた仲間とともに「こもれび石」を守りぬく。",
-    "genre": "防衛ストラテジー",
-    "gamePlatform": ["iOS", "Android"],
-    "operatingSystem": ["iOS", "Android"],
+    "description": "マナで森をひらき、目覚めた仲間を育てて、侵入者からこもれび石を守るタワーディフェンス。ひらく場所で敵の通り道が変わる。ブラウザですぐ無料で遊べて、iOS・Android でも配信中。",
+    "genre": ["タワーディフェンス", "ストラテジー"],
+    "gamePlatform": ["iOS", "Android", "Web browser"],
+    "operatingSystem": ["iOS", "Android", "Web"],
     "applicationCategory": "GameApplication",
-    "inLanguage": ["ja", "en", "zh-Hant"],
+    "playMode": "SinglePlayer",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"},
+    "sameAs": ["https://apps.apple.com/app/id6784138434", "https://play.google.com/store/apps/details?id=com.morifis.app", "https://play.hakumai-studio.com/morifis/"],
+    "inLanguage": ["ja", "en", "zh-Hant", "zh-Hans", "ko", "es", "pt-BR", "fr", "de", "it", "tr", "pl", "vi", "id", "fil", "ms", "ar", "th", "hi"],
     "url": "https://hakumai-studio.com/morifis/",
     "image": "https://hakumai-studio.com/assets/morifis/intro-poster.jpg",
     "author": {"@type": "Organization", "name": "Hakumai studio"},
@@ -720,11 +730,13 @@
           森の「こもれび石」を守りぬく、やさしい防衛ストラテジー。
         </p>
         <div class="hero-actions">
-          <a class="button primary" href="#opening" id="watch">
-            <span class="play-dot" aria-hidden="true">▶</span>オープニングを見る
+          <a class="button primary" href="https://play.hakumai-studio.com/morifis/" target="_blank" rel="noopener">
+            <span class="play-dot" aria-hidden="true">▶</span>ブラウザで無料プレイ
           </a>
-          <a class="button ghost" href="#game">ゲームについて</a>
+          <a class="button ghost" href="https://apps.apple.com/app/id6784138434" target="_blank" rel="noopener">App Store</a>
+          <a class="button ghost" href="https://play.google.com/store/apps/details?id=com.morifis.app" target="_blank" rel="noopener">Google Play</a>
         </div>
+        <a class="hero-watch" href="#opening" id="watch">▶ オープニングを見る</a>
         <p class="hero-note">配信中 · iOS / Android / Web</p>
       </div>
       <span class="scroll-hint" aria-hidden="true">SCROLL</span>

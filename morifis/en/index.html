@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Morifis — Gentle Forest-Defense Strategy | Hakumai studio</title>
-  <meta name="description" content="Morifis is a gentle forest-defense strategy game. Open the forest with mana, wake its little spirits, and protect the Komorebi Stone. Out now on iOS / Android / Web.">
-  <meta property="og:title" content="Morifis — Gentle Forest-Defense Strategy">
-  <meta property="og:description" content="A quiet forest, a creeping shadow. Open paths, wake the forest's spirits, and protect the Komorebi Stone. Out now on iOS / Android / Web.">
+  <title>Morifis — Forest Tower Defense, Free to Play in Your Browser</title>
+  <meta name="description" content="Open the forest with mana, raise the spirits that awaken, and defend the Komorebi Stone from invaders in this tower defense game. Where you open the forest changes the enemies' path. Play free in your browser right away — also on iOS and Android.">
+  <meta property="og:title" content="Morifis — Forest Tower Defense">
+  <meta property="og:description" content="Open the forest with mana, raise the spirits that awaken, and defend the Komorebi Stone from invaders in this tower defense game. Where you open the forest changes the enemies' path. Play free in your browser right away — also on iOS and Android.">
   <meta property="og:image" content="https://hakumai-studio.com/assets/morifis/intro-poster.jpg">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://hakumai-studio.com/morifis/en/">
@@ -14,8 +14,8 @@
   <meta property="og:site_name" content="Hakumai studio">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Morifis — Gentle Forest-Defense Strategy">
-  <meta name="twitter:description" content="A quiet forest, a creeping shadow. Open paths, wake the forest's spirits, and protect the Komorebi Stone. Out now on iOS / Android / Web.">
+  <meta name="twitter:title" content="Morifis — Forest Tower Defense">
+  <meta name="twitter:description" content="Open the forest with mana, raise the spirits that awaken, and defend the Komorebi Stone from invaders in this tower defense game. Where you open the forest changes the enemies' path. Play free in your browser right away — also on iOS and Android.">
   <meta name="twitter:image" content="https://hakumai-studio.com/assets/morifis/intro-poster.jpg">
   <meta name="theme-color" content="#0d1812">
   <link rel="icon" href="../../assets/morifis/icons/favicon-180.png" sizes="any">
@@ -213,6 +213,13 @@
     }
     .button.primary .play-dot { background: var(--forest-deep); }
 
+    .hero-watch {
+      display: inline-block; margin-top: 18px;
+      color: rgba(255, 255, 255, 0.82);
+      font-size: 13.5px; font-weight: 700;
+      text-decoration: underline; text-underline-offset: 4px;
+    }
+    .hero-watch:hover { color: #fff; }
     .hero-note {
       margin-top: 30px;
       color: rgba(255, 255, 255, 0.62);
@@ -625,12 +632,15 @@
     "@type": "VideoGame",
     "name": "Morifis",
     "alternateName": ["森守り", "もりふぃす"],
-    "description": "A gentle forest-defense strategy. Open the forest with mana, wake its spirits, and protect the Komorebi Stone together.",
-    "genre": "Defense strategy",
-    "gamePlatform": ["iOS", "Android"],
-    "operatingSystem": ["iOS", "Android"],
+    "description": "Open the forest with mana, raise the spirits that awaken, and defend the Komorebi Stone from invaders in this tower defense game. Where you open the forest changes the enemies' path. Play free in your browser right away — also on iOS and Android.",
+    "genre": ["Tower defense", "Strategy"],
+    "gamePlatform": ["iOS", "Android", "Web browser"],
+    "operatingSystem": ["iOS", "Android", "Web"],
     "applicationCategory": "GameApplication",
-    "inLanguage": ["ja", "en", "zh-Hant"],
+    "playMode": "SinglePlayer",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+    "sameAs": ["https://apps.apple.com/app/id6784138434", "https://play.google.com/store/apps/details?id=com.morifis.app", "https://play.hakumai-studio.com/morifis/"],
+    "inLanguage": ["ja", "en", "zh-Hant", "zh-Hans", "ko", "es", "pt-BR", "fr", "de", "it", "tr", "pl", "vi", "id", "fil", "ms", "ar", "th", "hi"],
     "url": "https://hakumai-studio.com/morifis/en/",
     "image": "https://hakumai-studio.com/assets/morifis/intro-poster.jpg",
     "author": {"@type": "Organization", "name": "Hakumai studio"},
@@ -686,11 +696,13 @@
           and keep the Komorebi Stone safe — a gentle forest-defense strategy.
         </p>
         <div class="hero-actions">
-          <a class="button primary" href="#opening" id="watch">
-            <span class="play-dot" aria-hidden="true">▶</span>Watch the opening
+          <a class="button primary" href="https://play.hakumai-studio.com/morifis/" target="_blank" rel="noopener">
+            <span class="play-dot" aria-hidden="true">▶</span>Play free in your browser
           </a>
-          <a class="button ghost" href="#game">About the game</a>
+          <a class="button ghost" href="https://apps.apple.com/app/id6784138434" target="_blank" rel="noopener">App Store</a>
+          <a class="button ghost" href="https://play.google.com/store/apps/details?id=com.morifis.app" target="_blank" rel="noopener">Google Play</a>
         </div>
+        <a class="hero-watch" href="#opening" id="watch">▶ Watch the opening</a>
         <p class="hero-note">Out now · iOS / Android / Web</p>
       </div>
       <span class="scroll-hint" aria-hidden="true">SCROLL</span>
