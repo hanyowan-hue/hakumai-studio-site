@@ -27,7 +27,19 @@ h3{font-size:16px;margin:0 0 6px}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;background:var(--accent);color:#f3eee1;font-weight:700;padding:11px 20px;border-radius:8px;text-decoration:none}
 .btn-2{background:transparent;color:var(--accent);border:1px solid var(--accent)}
-.hero{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.cover{position:relative;color:#f3eee1;background:#10201d center 40%/cover no-repeat;min-height:min(88vh,760px);display:flex;flex-direction:column}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,22,19,.9) 0%,rgba(9,22,19,.62) 38%,rgba(9,22,19,0) 70%)}
+.cover:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(233,227,211,0),var(--paper))}
+.cover .top{position:relative;z-index:1;padding:16px 24px}.cover .top a{color:#f3eee1;text-decoration:none;opacity:.85}
+.cover-in{position:relative;z-index:1;margin:auto 0;padding:24px 24px 110px;max-width:680px}
+.cover .eyebrow{font-size:14px;letter-spacing:.08em;opacity:.8;margin:0 0 6px}
+.cover h1{font-size:clamp(48px,8vw,96px);line-height:1;margin:0 0 18px;letter-spacing:.01em}
+.cover .catch{font-size:clamp(20px,2.4vw,28px);font-weight:700;line-height:1.5;margin:0 0 12px}
+.cover .sub{font-size:16px;margin:0 0 22px;max-width:32em}
+.cover .meta{font-size:13px;opacity:.75;margin:18px 0 0}
+.cover .btn{background:#f3eee1;color:#1d3a33}.cover .btn-2{background:transparent;color:#f3eee1;border:1px solid rgba(243,238,225,.6)}
+@media (max-width:640px){.cover{min-height:auto;background-position:62% 0;background-size:auto 520px;background-color:#0f201c}.cover:before{background:linear-gradient(180deg,rgba(9,22,19,0) 120px,rgba(9,22,19,.85) 360px,#0f201c 470px)}.cover-in{margin-top:250px;padding-bottom:100px}}
+.hero{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8px}
 .hero img,.hero video{border-radius:var(--radius);width:100%;aspect-ratio:720/1280;object-fit:cover;background:#1d1c19}
 .facts{display:grid;grid-template-columns:max-content 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);margin:0}
 .facts dt,.facts dd{margin:0;padding:10px 16px;border-bottom:1px solid var(--line)}
@@ -73,10 +85,11 @@ footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);colo
 </style>
 </head>
 <body>
-<div class="wrap">
+<header class="cover" style="background-image:url(/assets/ostea/press/ostea-hero-museum.jpg)" role="img" aria-label="博物館の大広間を「見渡す」で眺めたところ(全36体を組み上げた状態)">
 <nav class="top"><a href="/ostea/">← Ostea のページへ</a><a href="/ostea/press/en/" lang="en">English</a></nav>
-<h1>Ostea プレスキット</h1><p class="lead">報道・紹介のための素材と基本情報です。記事や動画でご自由にお使いください。</p>
-<div class="btns"><a class="btn" href="https://apps.apple.com/jp/app/id6822129347" target="_blank" rel="noopener">App Store で見る</a><a class="btn btn-2" href="/assets/ostea/press/ostea-presskit.zip" download>素材をまとめてダウンロード(ZIP)</a></div>
+<div class="cover-in"><p class="eyebrow">プレスキット</p><h1>Ostea</h1><p class="catch">骨を1本ずつはめて<br>恐竜や動物の骨格を組み立てる3Dパズル</p><p class="sub">組み上げた骨格は博物館の大広間に並び、歩いて見て回れます。</p>
+<div class="btns"><a class="btn" href="https://apps.apple.com/jp/app/id6822129347" target="_blank" rel="noopener">App Store で見る</a><a class="btn btn-2" href="/assets/ostea/press/ostea-presskit.zip" download>素材をまとめてダウンロード(ZIP)</a></div><p class="meta">iPhone・iPad ／ 2026年11月25日配信 ／ 版 1.0.1 で博物館を追加</p></div></header>
+<div class="wrap"><p class="lead">報道・紹介のための素材と基本情報です。記事や動画でご自由にお使いください。</p>
 <div class="hero"><video class="lead-video" src="/assets/ostea/press/video/ostea-video-tyrannosaurus-hall.mp4" poster="/assets/ostea/press/thumbs/ostea-video-tyrannosaurus-hall.jpg" autoplay muted loop playsinline width="720" height="1280" aria-label="ティラノサウルスが組み上がる(展示室)"></video>
 <img src="/assets/ostea/press/thumbs/ostea-ja-01-museum-overview.jpg" alt="博物館の大広間を「見渡す」で眺める(全36体を組み上げた状態)" width="480" height="1043">
 <img src="/assets/ostea/press/thumbs/ostea-ja-02-hall-mammoth.jpg" alt="完成した骨格(ケナガマンモス・展示室)" width="480" height="1043">
