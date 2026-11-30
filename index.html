@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hakumai Studio — Small worlds. Quiet tools. Made with care.</title>
-  <meta name="description" content="Hakumai Studio is an independent mobile game and app studio in Japan. We make small worlds and quiet tools — Morifis, Sotto Note, Seedly.">
+  <meta name="description" content="Hakumai Studio is an independent mobile game and app studio in Japan. We make small worlds and quiet tools — Morifis, Ostea, Sotto Note, Seedly.">
   <link rel="canonical" href="https://hakumai-studio.com/">
   <meta property="og:title" content="Hakumai Studio">
   <meta property="og:description" content="Small worlds. Quiet tools. Made with care.">
@@ -514,8 +514,8 @@
     /* --- アプリ一覧: 番号 + アイコン + 説明 + 矢印 --- */
     .apps {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 0;
+      grid-template-columns: repeat(2, minmax(0, 1fr));   /* 4つ=2列×2段 */
+      gap: clamp(26px, 3vw, 44px) 0;
       border: 0;
       border-radius: 0;
       background: none;
@@ -536,7 +536,7 @@
     }
 
     /* 縦の区切り線（手描き風に少し傾ける） */
-    .app-card + .app-card::before {
+    .app-card:nth-child(even)::before {
       content: "";
       position: absolute;
       left: 0;
@@ -1132,7 +1132,7 @@
         border-bottom: 1.5px solid var(--line);
       }
       .app-card:last-child { border-bottom: 0; }
-      .app-card + .app-card::before { display: none; }
+      .app-card:nth-child(even)::before { display: none; }
 
       .principles { grid-template-columns: 1fr; }
       .fact { grid-template-columns: 1fr; gap: 4px; }
@@ -1316,6 +1316,23 @@
             </p>
             <p class="app-legal">
               <a href="privacy/morifis/">Privacy</a>
+            </p>
+          </article>
+
+          <article class="app-card featured">
+            <span class="app-num">04</span>
+            <div class="app-visual">
+              <img src="assets/ostea/press/thumbs/ostea-app-icon.png" alt="Ostea app icon" loading="lazy">
+            </div>
+            <h3>Ostea</h3>
+            <p>A 3D puzzle for rebuilding dinosaur and animal skeletons.</p>
+            <p class="app-stores">
+              <a href="ostea/">View page</a>
+              <span>/</span>
+              <a href="https://apps.apple.com/app/id6822129347" target="_blank" rel="noopener">App Store</a>
+            </p>
+            <p class="app-legal">
+              <a href="privacy/ostea/">Privacy</a>
             </p>
           </article>
         </div>

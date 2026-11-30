@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ostea: a 3D puzzle for rebuilding dinosaur and animal skeletons | Hakumai Studio</title>
+<meta name="description" content="A 3D puzzle for iPhone and iPad where you rebuild the skeletons of dinosaurs and other animals one bone at a time, then see them on display in a museum. The first 5 skeletons are free, with no ads.">
+<link rel="canonical" href="https://hakumai-studio.com/ostea/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ostea: a 3D puzzle for rebuilding dinosaur and animal skeletons | Hakumai Studio">
+<meta property="og:description" content="A 3D puzzle for iPhone and iPad where you rebuild the skeletons of dinosaurs and other animals one bone at a time, then see them on display in a museum. The first 5 skeletons are free, with no ads.">
+<meta property="og:url" content="https://hakumai-studio.com/ostea/en/">
+<meta property="og:image" content="https://hakumai-studio.com/assets/ostea/press/ostea-hero-museum.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ja" href="https://hakumai-studio.com/ostea/">
+<link rel="alternate" hreflang="en" href="https://hakumai-studio.com/ostea/en/">
+<meta name="apple-itunes-app" content="app-id=6822129347">
+<meta name="theme-color" content="#e9e3d3">
+<link rel="icon" href="/assets/ostea/press/thumbs/ostea-app-icon.png">
+<style>
+:root{color-scheme:light;--paper:#e9e3d3;--card:#f3eee1;--ink:#25231f;--muted:#5f5a4f;--line:#cfc7b3;--accent:#2f5d50;--radius:10px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Helvetica Neue",Arial,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+a{color:var(--accent)}
+img,video{max-width:100%;height:auto;display:block}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.top{display:flex;justify-content:space-between;gap:12px;padding:16px 0;font-size:14px}
+.top a{color:var(--muted);text-decoration:none}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.3;margin:24px 0 8px;font-weight:700}
+h2{font-size:22px;margin:56px 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;background:var(--accent);color:#f3eee1;font-weight:700;padding:11px 20px;border-radius:8px;text-decoration:none}
+.btn-2{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.cover{position:relative;color:#f3eee1;background:#10201d center 40%/cover no-repeat;min-height:min(88vh,760px);display:flex;flex-direction:column}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,22,19,.9) 0%,rgba(9,22,19,.62) 38%,rgba(9,22,19,0) 70%)}
+.cover:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(233,227,211,0),var(--paper))}
+.cover .top{position:relative;z-index:1;padding:16px 24px}.cover .top a{color:#f3eee1;text-decoration:none;opacity:.85}
+.cover-in{position:relative;z-index:1;margin:auto 0;padding:24px 24px 110px;max-width:680px}
+.cover .eyebrow{font-size:14px;letter-spacing:.08em;opacity:.8;margin:0 0 6px}
+.cover h1{font-size:clamp(48px,8vw,96px);line-height:1;margin:0 0 18px;letter-spacing:.01em}
+.cover .catch{font-size:clamp(20px,2.4vw,28px);font-weight:700;line-height:1.5;margin:0 0 12px}
+.cover .sub{font-size:16px;margin:0 0 22px;max-width:32em}
+.cover .meta{font-size:13px;opacity:.75;margin:18px 0 0}
+.cover .btn{background:#f3eee1;color:#1d3a33}.cover .btn-2{background:transparent;color:#f3eee1;border:1px solid rgba(243,238,225,.6)}
+@media (max-width:640px){.cover{min-height:auto;background-position:62% 0;background-size:auto 520px;background-color:#0f201c}.cover:before{background:linear-gradient(180deg,rgba(9,22,19,0) 120px,rgba(9,22,19,.85) 360px,#0f201c 470px)}.cover-in{margin-top:250px;padding-bottom:100px}}
+.hero{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8px}
+.hero img,.hero video{border-radius:var(--radius);width:100%;aspect-ratio:720/1280;object-fit:cover;background:#1d1c19}
+.facts{display:grid;grid-template-columns:max-content 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);margin:0}
+.facts dt,.facts dd{margin:0;padding:10px 16px;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--muted);white-space:nowrap}
+.facts dt:last-of-type,.facts dd:last-of-type{border-bottom:0}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.feat p{margin:0;color:var(--muted);font-size:15px}
+.wide{max-width:70ch}
+.rows{display:flex;flex-direction:column;gap:40px;margin-top:8px}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
+.row.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.row.flip .row-fig{order:2}
+.row.plain{grid-template-columns:1fr;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px}
+.row-fig{background:#1d1c19;border:0}
+.row-fig img{width:100%}
+.row-fig figcaption{background:var(--card);border-top:1px solid var(--line)}
+.row-text h3{font-size:21px;margin:0 0 10px;line-height:1.45}
+.row-text p{margin:0 0 14px;max-width:60ch}
+.qs{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.qs li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:10px 14px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.qs b{font-size:17px}.qs span{color:var(--muted);font-size:14px;white-space:nowrap}
+.voice{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.voice li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px;display:grid;grid-template-columns:7.5em 1fr;gap:12px;align-items:baseline}
+.voice span{color:var(--accent);font-size:13px;font-weight:700}.voice b{font-weight:600}
+.levels{background:var(--card);border:1px solid var(--line);padding:20px 20px 0;display:flex;flex-direction:column;gap:16px}
+.levels figcaption{margin:4px -20px 0;padding:10px 20px}
+.lv-h{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:6px}
+.lv-h b{font-size:17px}.lv-h span{color:var(--muted);font-size:14px}
+.bar{height:12px;background:#ddd5c2;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);border-radius:6px}
+@media (max-width:720px){.row,.row.flip{grid-template-columns:1fr;gap:14px}.row.flip .row-fig{order:0}.voice li{grid-template-columns:1fr;gap:2px}}
+.quote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--accent);max-width:70ch}
+.quote p{margin:0 0 6px}.quote cite{font-style:normal;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:14px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+figure img,figure video{width:100%}
+figure.icon img{width:56%;margin:18px auto;border-radius:22%}
+figcaption{padding:8px 12px;font-size:14px;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+figcaption span{color:var(--muted)}
+figcaption a{white-space:nowrap}
+.note{color:var(--muted);font-size:14px}
+footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media (max-width:560px){.facts{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}.hero{grid-template-columns:repeat(2,1fr)}}
+
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8px}
+.strip img,.strip video{border-radius:var(--radius);width:100%;aspect-ratio:720/1280;object-fit:cover;background:#1d1c19}
+.vols{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.vols li{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 24px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.vols li:last-child{border-bottom:0}
+.vols b{font-size:17px;display:block;line-height:1.5}.vols small{color:var(--accent);font-size:14px;font-weight:700}.vols span{color:var(--muted);font-size:15px}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.prices div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.prices dt{color:var(--muted);font-size:14px;margin:0 0 2px}.prices dd{margin:0;font-size:21px;font-weight:700;line-height:1.4}
+.support{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 24px 20px}
+.support h3{font-size:18px;margin:26px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+.support h3:first-child{border-top:0;padding-top:0;margin-top:16px}
+.support h4{font-size:16px;margin:18px 0 4px}
+.support p{margin:0 0 10px;max-width:70ch}
+.support .contact{padding:0}
+.links{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-block;border:1px solid var(--accent);border-radius:8px;padding:9px 16px;text-decoration:none;font-weight:700}
+.cta{margin:56px 0 0;padding:32px 24px;background:#1d3a33;color:#f3eee1;border-radius:var(--radius);display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
+.cta p{margin:0;font-size:19px;font-weight:700;line-height:1.5}.cta small{display:block;font-size:14px;font-weight:400;opacity:.8}
+.cta .btn{background:#f3eee1;color:#1d3a33}
+@media (max-width:720px){.vols li{grid-template-columns:1fr}.prices{grid-template-columns:1fr}.strip{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<header class="cover" style="background-image:url(/assets/ostea/press/ostea-hero-museum.jpg)" role="img" aria-label="The museum&#x27;s great hall, with the skeletons you have built on display">
+<nav class="top"><a href="/">← Hakumai Studio</a><a href="/ostea/" lang="ja">日本語</a></nav>
+<div class="cover-in"><h1>Ostea</h1><p class="catch">Rebuild the skeletons of dinosaurs<br>and other animals one bone at a time</p><p class="sub">The skeletons you assemble go on display in a museum. Most of them are 3D scans of specimens held by universities and museums.</p>
+<div class="btns"><a class="btn" href="https://apps.apple.com/app/id6822129347" target="_blank" rel="noopener">View on the App Store</a><a class="btn btn-2" href="#features">See the features</a></div><p class="meta">iPhone and iPad / First 5 skeletons free / No ads</p></div></header>
+<main class="wrap">
+<div class="strip"><video src="/assets/ostea/press/video/ostea-video-tyrannosaurus-hall.mp4" poster="/assets/ostea/press/thumbs/ostea-video-tyrannosaurus-hall.jpg" autoplay muted loop playsinline width="720" height="1280" aria-label="A Tyrannosaurus skeleton coming together"></video>
+<img src="/assets/ostea/press/thumbs/ostea-en-02-hall-mammoth.jpg" alt="Finished skeleton: Woolly mammoth in the exhibition room" width="480" height="1043" loading="lazy">
+<img src="/assets/ostea/press/thumbs/ostea-en-03-assembly.jpg" alt="Assembly screen" width="480" height="1043" loading="lazy">
+<img src="/assets/ostea/press/thumbs/ostea-en-04-bone-quiz-giraffe.jpg" alt="Bone quiz: Giraffe" width="480" height="1043" loading="lazy">
+</div>
+<h2 id="about">About Ostea</h2><p class="wide"><strong>A 3D puzzle where you rebuild the skeletons of dinosaurs and other animals one bone at a time. The skeletons you assemble go on display in a museum.</strong></p><p class="wide">The app has 36 skeletons, and most of them are 3D scans of skeleton specimens held by universities and museums, including the Natural History Museum of the University of Pisa. The bones start out scattered, and you drag each one to where it belongs on the body. The 5 in the first volume (Triceratops, Cat, Human, Giraffe and Bottlenose dolphin) are free.</p><p class="wide">Version 1.0.1 adds a museum. The skeletons you assemble are displayed together in one great hall at close to life size. From a small cat to a Tyrannosaurus that towers overhead, you can walk among them and see how they compare in size. The more you assemble, the more exhibits there are.</p><p class="wide">Look closely at the shape of a bone and you can see how the animal lived. The part of a cat&#x27;s hindlimb that looks like a backward-bending knee, for example, is actually its heel. Cats hold their heels high and stand on their toes, so the bones beyond the heel become part of the leg&#x27;s length. That gives them a longer stride and helps them run fast when chasing prey. A three-choice Bone quiz asks you to make connections like this while you look at the skeleton you built: 49 questions across 34 animals, each answer with an explanation and a cited source.</p>
+<h2 id="features">What you can do</h2><div class="rows">
+<section class="row"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-en-feature-1.jpg" alt="The great hall in Overview, with all 36 skeletons assembled" loading="lazy"><figcaption><span>The great hall in Overview, with all 36 skeletons assembled</span></figcaption></figure><div class="row-text"><h3>A museum that grows as you build</h3><p>Version 1.0.1 adds a museum. The skeletons you assemble are displayed together in one great hall at close to life size. From a small cat to a Tyrannosaurus that towers overhead, you can walk among them and see how they compare in size. Tap the floor or a platform to walk closer, or use Overview to see the whole hall from above. The Orca, the whales and Pteranodon hang from the ceiling, so you can walk underneath and look up at them. Only the skeletons you have built stand on their platforms.</p></div></section>
+<section class="row flip"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-en-feature-2.jpg" alt="Bone quiz: Giraffe. The bone in question glows" loading="lazy"><figcaption><span>Bone quiz: Giraffe. The bone in question glows</span></figcaption></figure><div class="row-text"><h3>A Bone quiz about how animals lived</h3><p>Three-choice questions you answer while looking at the skeleton you just built: 49 questions across 34 animals. The teeth of an adult Tyrannosaurus, for example, were not thin like knives but thick and deep-rooted. It used them to crush the bones of its prey and swallow them. Every answer comes with an explanation like this and a cited source.</p><ul class="qs"><li><b>What did these thick teeth do?</b><span>Tyrannosaurus</span></li><li><b>How do raised heels help?</b><span>Cat</span></li><li><b>What is this long tusk mainly for?</b><span>Narwhal</span></li></ul></div></section>
+<section class="row"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-en-feature-3.jpg" alt="Giraffe: a 3D scan of specimen C 217, Natural History Museum of the University of Pisa" loading="lazy"><figcaption><span>Giraffe: a 3D scan of specimen C 217, Natural History Museum of the University of Pisa</span></figcaption></figure><div class="row-text"><h3>Skeletons made from scans of university and museum specimens</h3><p>Most of the skeletons come from 3D scans of skeleton specimens in university and museum collections. The Giraffe, Asian elephant, Orca and Narwhal, among others, are made from specimens at the Natural History Museum of the University of Pisa. Others come from scans of display replicas, from medical CT data, or from reconstructed models. Each specimen states how it was made and lists its sources.</p></div></section>
+<section class="row flip"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-en-feature-4.jpg" alt="The VoiceOver screen: Triceratops. Each bone you identify appears and glows on the skeleton above" loading="lazy"><figcaption><span>The VoiceOver screen: Triceratops. Each bone you identify appears and glows on the skeleton above</span></figcaption></figure><div class="row-text"><h3>Playable by ear with VoiceOver</h3><p>With VoiceOver on, the puzzle becomes bone identification: you hear a clue written for each bone and choose where on the body it belongs. Each bone you identify then appears, with a soft glow, on a 3D skeleton at the top of the screen, so the people sitting beside you can watch the skeleton come together. The encyclopedia and the Bone quiz can be read with VoiceOver too, in all 10 languages.</p><ol class="voice"><li><span>Clue</span><b>&quot;It has three horns and a wide, spreading bony frill.&quot;</b></li><li><span>Wrong place</span><b>&quot;Closer to the tail&quot;</b></li><li><span>Right place</span><b>The bone snaps in with a sound and a haptic</b></li></ol></div></section>
+<section class="row"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-en-feature-5.jpg" alt="View this bone alone: Tyrannosaurus skull: &quot;The huge skull holds rows of thick teeth with serrated edges.&quot;" loading="lazy"><figcaption><span>View this bone alone: Tyrannosaurus skull: &quot;The huge skull holds rows of thick teeth with serrated edges.&quot;</span></figcaption></figure><div class="row-text"><h3>Take out a single bone to see its name and shape</h3><p>Tap a bone in a finished skeleton to see its name and description, along with its Latin name. View this bone alone takes that single bone out for a closer look. Use Part names to display names such as head, neck and legs together. They line up on both sides, each joined to its bone by a line, and tapping a name also brings up that bone&#x27;s description.</p></div></section>
+<section class="row flip"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-en-feature-6.jpg" alt="Underwater scene: Bottlenose dolphin" loading="lazy"><figcaption><span>Underwater scene: Bottlenose dolphin</span></figcaption></figure><div class="row-text"><h3>The exhibition room or a habitat scene</h3><p>Turn a finished skeleton to study it from any angle, in the exhibition room or in a scene of the animal&#x27;s habitat, such as a forest or underwater. On supported devices, AR places it in your room at life size.</p></div></section>
+<section class="row"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-en-feature-7.jpg" alt="Volume list, with the museum entrance at the top" loading="lazy"><figcaption><span>Volume list, with the museum entrance at the top</span></figcaption></figure><div class="row-text"><h3>36 skeletons, from dinosaurs to sea animals</h3><p>Five volumes: First specimens (5, free), Dinosaurs and ancient creatures (9), Land animals (9), Sea animals (6), and Large animals of forests and grasslands (7). Each skeleton you complete adds a plate to the encyclopedia.</p></div></section>
+<section class="row flip"><figure class="row-fig levels"><div class="lv"><div class="lv-h"><b>Easy</b><span>10 pieces · About 3–5 min</span></div><div class="bar"><i style="width:5%"></i></div></div><div class="lv"><div class="lv-h"><b>Normal</b><span>27 pieces · About 10–15 min</span></div><div class="bar"><i style="width:15%"></i></div></div><div class="lv"><div class="lv-h"><b>Expert</b><span>183 pieces · 30 min or more (progress saved)</span></div><div class="bar"><i style="width:100%"></i></div></div><figcaption><span>The Human. Expert has 183 pieces: every bone in the body</span></figcaption></figure><div class="row-text"><h3>Choose your difficulty</h3><p>Play in Easy or Normal mode, and the Human also has Expert. Available levels vary by specimen. Turn on the timer only when you want it.</p></div></section>
+</div>
+<h2 id="list">The 36 skeletons</h2><p class="note">They are grouped into 5 volumes. The first volume is free.</p><ul class="vols"><li><div><b>First specimens</b><small>5, free</small></div><span>Triceratops, Cat, Human, Giraffe, Bottlenose dolphin</span></li><li><div><b>Dinosaurs and ancient creatures</b><small>9</small></div><span>Tyrannosaurus, Brachiosaurus, Stegosaurus, Pteranodon, Megalodon, Woolly mammoth and more</span></li><li><div><b>Land animals</b><small>9</small></div><span>Asian elephant, Cheetah, Tiger, Gorilla, Eastern grey kangaroo, Horse and more</span></li><li><div><b>Sea animals</b><small>6</small></div><span>Orca, Minke whale, Narwhal, West Indian manatee, Loggerhead sea turtle, African penguin</span></li><li><div><b>Large animals of forests and grasslands</b><small>7</small></div><span>Dromedary, Sloth bear, Lowland tapir, Fallow deer, Hamadryas baboon, Puma, Domestic pig</span></li></ul>
+<h2 id="price">Price</h2><dl class="prices"><div><dt>First volume (5 skeletons)</dt><dd>Free</dd></div><div><dt>The other 4 volumes</dt><dd>One-time purchase each</dd></div><div><dt>All 4 volumes</dt><dd>Bundle available</dd></div></dl><p class="note">Every purchase is one-time. There are no ads and no subscriptions. Prices vary by country, so please check the App Store.</p>
+<h2 id="spec">Devices and languages</h2><dl class="facts"><dt>Devices</dt><dd>iPhone and iPad (iOS 15.0 or later)</dd><dt>Languages</dt><dd>English, Japanese, German, French, Spanish, Italian, Korean, Brazilian Portuguese, Simplified Chinese, Traditional Chinese</dd></dl>
+<div class="cta"><p>Ostea<small>iPhone and iPad / First 5 skeletons free / No ads</small></p><a class="btn" href="https://apps.apple.com/app/id6822129347" target="_blank" rel="noopener">View on the App Store</a></div>
+<h2 id="support"><span id="en"></span>Support</h2><div class="support">
+<h3>Frequently asked questions</h3>
+<h4>Restore purchases</h4>
+<p>In the app, open Settings → Data → Restore purchases and tap Restore purchases. This unlocks volumes you bought on another device.</p>
+
+<h4>Continue on another device</h4>
+<p>On iPhone and iPad with iCloud available, turn on Settings → Data → Sync with iCloud in the app to sync your progress and settings. Use the same Apple Account for iCloud on both devices and enable sync on both.</p>
+<p>Check Last synced to see the sync status. If syncing fails, check your connection and iCloud settings.</p>
+
+<h4>Turn off sounds or vibration</h4>
+<p>In Settings → Sound &amp; haptics, you can turn off Sound effects, Nature sounds and Vibration individually. Vibration works on supported devices only.</p>
+
+<h4>Supported languages</h4>
+<p>Ostea supports 10 languages: Japanese, English, German, French, Spanish, Korean, Portuguese (Brazil), Italian, Traditional Chinese and Simplified Chinese. Change the language in Settings → Display → Language.</p>
+
+<h4>Report a problem</h4>
+<p>Open Settings → Support → Contact us in the app, choose Bug, and describe what happened and the steps you took. Including the specimen or screen name and your device model helps us investigate.</p>
+
+<h3>Contact us</h3>
+<div class="contact">
+<p>Open Settings → Support → Contact us in the app. Choose Bug, Request or Other and enter a message of up to 5000 characters. The reply email address is optional; please enter it if you need a reply.</p>
+<p>You can also email us, including if you cannot send a message from the app.<br><a href="mailto:support@hakumai-studio.com">support@hakumai-studio.com</a></p>
+</div>
+
+<h3>Privacy policy</h3>
+<p>For details on how data is handled, read the <a href="/privacy/ostea/#en">Ostea Privacy Policy</a>.</p>
+</div>
+<h2 id="links">Related pages</h2><ul class="links"><li><a href="/ostea/models/">3D model sources and downloads</a></li><li><a href="/privacy/ostea/#en">Privacy policy</a></li><li><a href="/ostea/press/en/">Press kit</a></li></ul>
+<p class="note" style="margin-top:28px">Each specimen in the app states how its 3D model was made and lists its sources. The encyclopedia illustrations and background art were made with AI image generation.</p>
+<footer><p>© 2026 <a href="/">Hakumai Studio</a></p><p>Apple, App Store, iPhone and iPad are trademarks of Apple Inc.</p></footer>
+</main>
+</body>
+</html>

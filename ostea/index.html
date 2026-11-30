@@ -1,135 +1,174 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ostea サポート / Support — Hakumai Studio</title>
-  <meta name="description" content="骨格標本を組み立てるパズル Ostea のサポート。購入の復元、iCloud 同期、音と振動、対応言語、お問い合わせの案内。Ostea support and frequently asked questions in Japanese and English.">
-  <link rel="canonical" href="https://hakumai-studio.com/ostea/">
-  <meta name="theme-color" content="#f4f7ec">
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #203d31;
-      --muted: #61756a;
-      --leaf: #2f7b66;
-      --paper: #fffdf0;
-      --wash: #edf4df;
-      --line: #d5dfbd;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Segoe UI", sans-serif;
-      line-height: 1.75;
-      color: var(--ink);
-      background:
-        radial-gradient(circle at 15% 0%, rgba(158, 202, 151, 0.38), transparent 32rem),
-        radial-gradient(circle at 85% 10%, rgba(120, 184, 177, 0.22), transparent 28rem),
-        #f4f7ec;
-    }
-    main {
-      width: min(960px, calc(100% - 32px));
-      margin: 40px auto;
-      padding: clamp(24px, 5vw, 56px);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      background: rgba(255, 253, 240, 0.94);
-      box-shadow: 0 24px 80px rgba(27, 52, 41, 0.14);
-      overflow-wrap: anywhere;
-    }
-    h1, h2, h3, h4 { line-height: 1.4; color: var(--ink); }
-    h1 { margin: 0 0 8px; font-size: clamp(32px, 6vw, 52px); line-height: 1.28; }
-    h2 { margin: 44px 0 14px; padding-top: 20px; border-top: 1px solid var(--line); font-size: clamp(22px, 3.8vw, 30px); }
-    h3 { margin: 32px 0 14px; font-size: 22px; }
-    h4 { margin: 24px 0 8px; font-size: 18px; }
-    p { margin: 0 0 16px; }
-    a { color: var(--leaf); font-weight: 700; text-underline-offset: 3px; }
-    a:focus-visible { outline: 3px solid var(--leaf); outline-offset: 4px; }
-    .lead { margin: 12px 0 24px; color: var(--muted); font-size: 17px; }
-    .language-nav { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 34px; }
-    .language-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 15px; border: 1px solid var(--line); border-radius: 999px; background: var(--wash); text-decoration: none; }
-    section { scroll-margin-top: 24px; }
-    .contact { padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: #f7f8e9; }
-    .contact p:last-child { margin-bottom: 0; }
-    footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-    @media (max-width: 480px) { main { margin: 16px auto; } }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ostea(オステア) 恐竜や動物の骨格を組み立てる3Dパズル | Hakumai Studio</title>
+<meta name="description" content="恐竜や動物の骨格を、骨を1本ずつはめて組み立てる iPhone・iPad の3Dパズル。組み上げた骨格は博物館に並びます。最初の5体は無料、広告なし。">
+<link rel="canonical" href="https://hakumai-studio.com/ostea/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ostea(オステア) 恐竜や動物の骨格を組み立てる3Dパズル | Hakumai Studio">
+<meta property="og:description" content="恐竜や動物の骨格を、骨を1本ずつはめて組み立てる iPhone・iPad の3Dパズル。組み上げた骨格は博物館に並びます。最初の5体は無料、広告なし。">
+<meta property="og:url" content="https://hakumai-studio.com/ostea/">
+<meta property="og:image" content="https://hakumai-studio.com/assets/ostea/press/ostea-hero-museum.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ja" href="https://hakumai-studio.com/ostea/">
+<link rel="alternate" hreflang="en" href="https://hakumai-studio.com/ostea/en/">
+<meta name="apple-itunes-app" content="app-id=6822129347">
+<meta name="theme-color" content="#e9e3d3">
+<link rel="icon" href="/assets/ostea/press/thumbs/ostea-app-icon.png">
+<style>
+:root{color-scheme:light;--paper:#e9e3d3;--card:#f3eee1;--ink:#25231f;--muted:#5f5a4f;--line:#cfc7b3;--accent:#2f5d50;--radius:10px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Helvetica Neue",Arial,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-wrap:anywhere}
+a{color:var(--accent)}
+img,video{max-width:100%;height:auto;display:block}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.top{display:flex;justify-content:space-between;gap:12px;padding:16px 0;font-size:14px}
+.top a{color:var(--muted);text-decoration:none}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.3;margin:24px 0 8px;font-weight:700}
+h2{font-size:22px;margin:56px 0 16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 20px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;background:var(--accent);color:#f3eee1;font-weight:700;padding:11px 20px;border-radius:8px;text-decoration:none}
+.btn-2{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.cover{position:relative;color:#f3eee1;background:#10201d center 40%/cover no-repeat;min-height:min(88vh,760px);display:flex;flex-direction:column}
+.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,22,19,.9) 0%,rgba(9,22,19,.62) 38%,rgba(9,22,19,0) 70%)}
+.cover:after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(233,227,211,0),var(--paper))}
+.cover .top{position:relative;z-index:1;padding:16px 24px}.cover .top a{color:#f3eee1;text-decoration:none;opacity:.85}
+.cover-in{position:relative;z-index:1;margin:auto 0;padding:24px 24px 110px;max-width:680px}
+.cover .eyebrow{font-size:14px;letter-spacing:.08em;opacity:.8;margin:0 0 6px}
+.cover h1{font-size:clamp(48px,8vw,96px);line-height:1;margin:0 0 18px;letter-spacing:.01em}
+.cover .catch{font-size:clamp(20px,2.4vw,28px);font-weight:700;line-height:1.5;margin:0 0 12px}
+.cover .sub{font-size:16px;margin:0 0 22px;max-width:32em}
+.cover .meta{font-size:13px;opacity:.75;margin:18px 0 0}
+.cover .btn{background:#f3eee1;color:#1d3a33}.cover .btn-2{background:transparent;color:#f3eee1;border:1px solid rgba(243,238,225,.6)}
+@media (max-width:640px){.cover{min-height:auto;background-position:62% 0;background-size:auto 520px;background-color:#0f201c}.cover:before{background:linear-gradient(180deg,rgba(9,22,19,0) 120px,rgba(9,22,19,.85) 360px,#0f201c 470px)}.cover-in{margin-top:250px;padding-bottom:100px}}
+.hero{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8px}
+.hero img,.hero video{border-radius:var(--radius);width:100%;aspect-ratio:720/1280;object-fit:cover;background:#1d1c19}
+.facts{display:grid;grid-template-columns:max-content 1fr;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);margin:0}
+.facts dt,.facts dd{margin:0;padding:10px 16px;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--muted);white-space:nowrap}
+.facts dt:last-of-type,.facts dd:last-of-type{border-bottom:0}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.feat p{margin:0;color:var(--muted);font-size:15px}
+.wide{max-width:70ch}
+.rows{display:flex;flex-direction:column;gap:40px;margin-top:8px}
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:center}
+.row.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.row.flip .row-fig{order:2}
+.row.plain{grid-template-columns:1fr;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px}
+.row-fig{background:#1d1c19;border:0}
+.row-fig img{width:100%}
+.row-fig figcaption{background:var(--card);border-top:1px solid var(--line)}
+.row-text h3{font-size:21px;margin:0 0 10px;line-height:1.45}
+.row-text p{margin:0 0 14px;max-width:60ch}
+.qs{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.qs li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;padding:10px 14px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.qs b{font-size:17px}.qs span{color:var(--muted);font-size:14px;white-space:nowrap}
+.voice{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.voice li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px;display:grid;grid-template-columns:7.5em 1fr;gap:12px;align-items:baseline}
+.voice span{color:var(--accent);font-size:13px;font-weight:700}.voice b{font-weight:600}
+.levels{background:var(--card);border:1px solid var(--line);padding:20px 20px 0;display:flex;flex-direction:column;gap:16px}
+.levels figcaption{margin:4px -20px 0;padding:10px 20px}
+.lv-h{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:6px}
+.lv-h b{font-size:17px}.lv-h span{color:var(--muted);font-size:14px}
+.bar{height:12px;background:#ddd5c2;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent);border-radius:6px}
+@media (max-width:720px){.row,.row.flip{grid-template-columns:1fr;gap:14px}.row.flip .row-fig{order:0}.voice li{grid-template-columns:1fr;gap:2px}}
+.quote{margin:0;padding:6px 0 6px 18px;border-left:3px solid var(--accent);max-width:70ch}
+.quote p{margin:0 0 6px}.quote cite{font-style:normal;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:14px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+figure img,figure video{width:100%}
+figure.icon img{width:56%;margin:18px auto;border-radius:22%}
+figcaption{padding:8px 12px;font-size:14px;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+figcaption span{color:var(--muted)}
+figcaption a{white-space:nowrap}
+.note{color:var(--muted);font-size:14px}
+footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media (max-width:560px){.facts{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}.hero{grid-template-columns:repeat(2,1fr)}}
+
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:8px}
+.strip img,.strip video{border-radius:var(--radius);width:100%;aspect-ratio:720/1280;object-fit:cover;background:#1d1c19}
+.vols{list-style:none;padding:0;margin:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.vols li{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 24px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.vols li:last-child{border-bottom:0}
+.vols b{font-size:17px;display:block;line-height:1.5}.vols small{color:var(--accent);font-size:14px;font-weight:700}.vols span{color:var(--muted);font-size:15px}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 14px}
+.prices div{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.prices dt{color:var(--muted);font-size:14px;margin:0 0 2px}.prices dd{margin:0;font-size:21px;font-weight:700;line-height:1.4}
+.support{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:8px 24px 20px}
+.support h3{font-size:18px;margin:26px 0 8px;padding-top:18px;border-top:1px solid var(--line)}
+.support h3:first-child{border-top:0;padding-top:0;margin-top:16px}
+.support h4{font-size:16px;margin:18px 0 4px}
+.support p{margin:0 0 10px;max-width:70ch}
+.support .contact{padding:0}
+.links{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-block;border:1px solid var(--accent);border-radius:8px;padding:9px 16px;text-decoration:none;font-weight:700}
+.cta{margin:56px 0 0;padding:32px 24px;background:#1d3a33;color:#f3eee1;border-radius:var(--radius);display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
+.cta p{margin:0;font-size:19px;font-weight:700;line-height:1.5}.cta small{display:block;font-size:14px;font-weight:400;opacity:.8}
+.cta .btn{background:#f3eee1;color:#1d3a33}
+@media (max-width:720px){.vols li{grid-template-columns:1fr}.prices{grid-template-columns:1fr}.strip{grid-template-columns:repeat(2,1fr)}}
+</style>
 </head>
 <body>
-<main>
-  <header>
-    <h1>Ostea</h1>
-    <p class="lead">サポート / <span lang="en">Support</span></p>
-    <nav class="language-nav" aria-label="言語 / Language">
-      <a href="#ja" lang="ja">日本語</a>
-      <a href="#en" lang="en">English</a>
-    </nav>
-  </header>
+<header class="cover" style="background-image:url(/assets/ostea/press/ostea-hero-museum.jpg)" role="img" aria-label="博物館の大広間に、組み上げた骨格が並んでいるところ">
+<nav class="top"><a href="/">← Hakumai Studio</a><a href="/ostea/en/" lang="en">English</a></nav>
+<div class="cover-in"><h1>Ostea</h1><p class="catch">恐竜や動物の骨格を<br>骨を1本ずつはめて組み立てる</p><p class="sub">組み上げた骨格は博物館に並びます。骨格の多くは、大学や博物館が収蔵する標本の3Dスキャンです。</p>
+<div class="btns"><a class="btn" href="https://apps.apple.com/jp/app/id6822129347" target="_blank" rel="noopener">App Store で見る</a><a class="btn btn-2" href="#features">特徴を見る</a></div><p class="meta">iPhone・iPad ／ 最初の5体は無料 ／ 広告なし</p></div></header>
+<main class="wrap">
+<div class="strip"><video src="/assets/ostea/press/video/ostea-video-tyrannosaurus-hall.mp4" poster="/assets/ostea/press/thumbs/ostea-video-tyrannosaurus-hall.jpg" autoplay muted loop playsinline width="720" height="1280" aria-label="ティラノサウルスの骨格が組み上がる様子"></video>
+<img src="/assets/ostea/press/thumbs/ostea-ja-02-hall-mammoth.jpg" alt="完成した骨格(ケナガマンモス・展示室)" width="480" height="1043" loading="lazy">
+<img src="/assets/ostea/press/thumbs/ostea-ja-03-assembly.jpg" alt="組み立ての画面" width="480" height="1043" loading="lazy">
+<img src="/assets/ostea/press/thumbs/ostea-ja-04-bone-quiz-giraffe.jpg" alt="骨クイズ(キリン)" width="480" height="1043" loading="lazy">
+</div>
+<h2 id="about">Ostea とは</h2><p class="wide"><strong>恐竜や動物の骨格を、骨を1本ずつはめて組み立てる3Dパズルです。組み上げた骨格は博物館に並びます。</strong></p><p class="wide">収録は36体で、その多くは、ピサ大学自然史博物館など、大学や博物館が収蔵する骨格標本を3Dスキャンしたものです。ばらばらに置かれた骨を指で動かし、体の正しい場所にはめていきます。最初の巻の5体(トリケラトプス、ネコ、ヒト、キリン、バンドウイルカ)は無料で遊べます。</p><p class="wide">版 1.0.1 で、博物館ができました。組み上げた骨格が、1つの大広間に実物に近い大きさで並びます。小さなネコから、見上げる高さのティラノサウルスまで、大きさの違いを歩いて確かめられます。組むほど展示が増えていきます。</p><p class="wide">骨の形をよく見ると、その動物の暮らしが見えてきます。たとえば、ネコの後ろ足で「ひざが逆に曲がっている」ように見える所は、実はかかとです。かかとを高く上げて指だけで立ち、かかとから先の骨まで脚の一部として使っています。一歩で遠くまで届くので、獲物を追うときに速く走れます。完成した骨格を見ながら、こうした形と暮らしのつながりを考える3択の「骨クイズ」が34体に49問あり、答えには解説と出典が付きます。</p>
+<h2 id="features">できること</h2><div class="rows">
+<section class="row"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-ja-feature-1.jpg" alt="「見渡す」で眺めた大広間(全36体を組み上げた状態)" loading="lazy"><figcaption><span>「見渡す」で眺めた大広間(全36体を組み上げた状態)</span></figcaption></figure><div class="row-text"><h3>組むほど展示が増える博物館</h3><p>版 1.0.1 で博物館ができました。組み上げた骨格は、1つの大広間に実物に近い大きさで並びます。小さなネコから、見上げる高さのティラノサウルスまで、大きさの違いを歩いて確かめられます。床や台を押すと歩いて近づけ、「見渡す」で高い所から広間全体を眺められます。シャチやクジラ、プテラノドンは天井から吊られ、下を歩きながら見上げられます。台に立つのは自分で組み上げた骨格だけです。</p></div></section>
+<section class="row flip"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-ja-feature-2.jpg" alt="骨クイズ(キリン)。問いの骨が光ります" loading="lazy"><figcaption><span>骨クイズ(キリン)。問いの骨が光ります</span></figcaption></figure><div class="row-text"><h3>骨の形から暮らしを考える「骨クイズ」</h3><p>組み上げた骨格を見ながら答える3択のクイズが、34体に49問あります。たとえば大人のティラノサウルスの歯は、ナイフのように薄くはなく、太く根の深い形です。この歯で獲物を骨ごとかみ砕き、飲みこんでいました。答えには、こうした解説と、もとにした資料の出典が付きます。</p><ul class="qs"><li><b>この太い歯で、何をした?</b><span>ティラノサウルス</span></li><li><b>かかとを浮かせると、何がいい?</b><span>ネコ</span></li><li><b>この長い牙、おもに何に使う?</b><span>イッカク</span></li></ul></div></section>
+<section class="row"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-ja-feature-3.jpg" alt="キリン。ピサ大学自然史博物館の標本(収蔵番号 C 217)の3Dスキャン" loading="lazy"><figcaption><span>キリン。ピサ大学自然史博物館の標本(収蔵番号 C 217)の3Dスキャン</span></figcaption></figure><div class="row-text"><h3>大学や博物館の標本のスキャンから作った骨格</h3><p>骨格の多くは、大学や博物館が収蔵する骨格標本の3Dスキャンがもとです。キリン、アジアゾウ、シャチ、イッカクなどは、ピサ大学自然史博物館の標本から作っています。展示用の複製のスキャン、医療用CTから作った骨格、資料をもとにした復元モデルも含みます。標本ごとに成り立ちと出典を載せています。</p></div></section>
+<section class="row flip"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-ja-feature-4.jpg" alt="VoiceOver の画面(トリケラトプス)。当てた骨が上の骨格に現れて光ります" loading="lazy"><figcaption><span>VoiceOver の画面(トリケラトプス)。当てた骨が上の骨格に現れて光ります</span></figcaption></figure><div class="row-text"><h3>音を手がかりに組み立てられる</h3><p>読み上げ機能 VoiceOver を使うと、骨ごとの手がかりを聞いて、体のどこの骨かを当てるパズルになります。当てた骨は、画面の上の3Dの骨格に現れて、ふわっと光ります。耳で組み立てる人の隣で、家族や友だちが骨格のできていく様子を一緒に見られます。図鑑と骨クイズも読み上げで使えます。10言語すべてに対応しています。</p><ol class="voice"><li><span>手がかり</span><b>「3本の角と、大きく広がるえり飾りがあります。」</b></li><li><span>違う場所なら</span><b>「もっと尾のほうです」</b></li><li><span>合えば</span><b>音と振動で、骨がはまります</b></li></ol></div></section>
+<section class="row"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-ja-feature-5.jpg" alt="「この骨だけ見る」で取り出したティラノサウルスの頭骨。「巨大な頭骨に、縁がぎざぎざした太い歯が並びます。」" loading="lazy"><figcaption><span>「この骨だけ見る」で取り出したティラノサウルスの頭骨。「巨大な頭骨に、縁がぎざぎざした太い歯が並びます。」</span></figcaption></figure><div class="row-text"><h3>骨を1本だけ取り出して名前と形を見る</h3><p>完成した骨格の骨を押すと、その骨の名前と説明が出ます。ラテン語の名前も添えてあります。「この骨だけ見る」で、その骨を1本だけ取り出して見られます。「部位の名前」で、頭・首・脚などの名前をまとめて表示できます。名前は左右に並んで線で骨につながり、名前を押しても、その骨の説明が出ます。</p></div></section>
+<section class="row flip"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-ja-feature-6.jpg" alt="水中の風景(バンドウイルカ)" loading="lazy"><figcaption><span>水中の風景(バンドウイルカ)</span></figcaption></figure><div class="row-text"><h3>展示室と住みかの風景で眺める</h3><p>完成した骨格は、好きな角度に回して観察できます。背景は展示室のほか、森や水中など、その動物の住みかの風景に切り替えられます。対応端末では AR で実物大の骨格を部屋に置けます。</p></div></section>
+<section class="row"><figure class="row-fig"><img src="/assets/ostea/press/feat/ostea-ja-feature-7.jpg" alt="図鑑の巻の一覧。いちばん上が博物館の入口" loading="lazy"><figcaption><span>図鑑の巻の一覧。いちばん上が博物館の入口</span></figcaption></figure><div class="row-text"><h3>恐竜から海の動物まで36体</h3><p>はじまりの標本(5体・無料)、恐竜と古代の生き物(9体)、陸の動物(9体)、海の動物(6体)、森と草原の大型動物(7体)の5巻です。組み上げるたびに、図鑑に図版が描かれていきます。</p></div></section>
+<section class="row flip"><figure class="row-fig levels"><div class="lv"><div class="lv-h"><b>かんたん</b><span>10片 · 約3〜5分</span></div><div class="bar"><i style="width:5%"></i></div></div><div class="lv"><div class="lv-h"><b>ふつう</b><span>27片 · 約10〜15分</span></div><div class="bar"><i style="width:15%"></i></div></div><div class="lv"><div class="lv-h"><b>標本士</b><span>183片 · 30分〜(途中保存あり)</span></div><div class="bar"><i style="width:100%"></i></div></div><figcaption><span>ヒトの場合。標本士の183片は、全身の骨を1本ずつ</span></figcaption></figure><div class="row-text"><h3>難易度を選べる</h3><p>難易度は「かんたん」と「ふつう」。ヒトには、さらに「標本士」があります(選べる難易度は標本ごとに異なります)。タイマーは見たいときだけオンにできます。</p></div></section>
+</div>
+<h2 id="list">収録している36体</h2><p class="note">5つの巻に分かれています。最初の巻は無料です。</p><ul class="vols"><li><div><b>はじまりの標本</b><small>5体・無料</small></div><span>トリケラトプス、ネコ、ヒト、キリン、バンドウイルカ</span></li><li><div><b>恐竜と古代の生き物</b><small>9体</small></div><span>ティラノサウルス、ブラキオサウルス、ステゴサウルス、プテラノドン、メガロドン、ケナガマンモスなど</span></li><li><div><b>陸の動物</b><small>9体</small></div><span>アジアゾウ、チーター、トラ、ゴリラ、オオカンガルー、ウマなど</span></li><li><div><b>海の動物</b><small>6体</small></div><span>シャチ、ミンククジラ、イッカク、アメリカマナティー、アカウミガメ、ケープペンギン</span></li><li><div><b>森と草原の大型動物</b><small>7体</small></div><span>ヒトコブラクダ、ナマケグマ、アメリカバク、ダマジカ、マントヒヒ、ピューマ、ブタ</span></li></ul>
+<h2 id="price">料金</h2><dl class="prices"><div><dt>最初の巻(5体)</dt><dd>無料</dd></div><div><dt>ほかの巻(4巻)</dt><dd>1巻 480円</dd></div><div><dt>4巻セット</dt><dd>1,500円</dd></div></dl><p class="note">どれも買い切りです。広告と定期購入はありません。価格は日本の App Store のものです。</p>
+<h2 id="spec">対応機種と言語</h2><dl class="facts"><dt>対応機種</dt><dd>iPhone・iPad(iOS 15.0 以降)</dd><dt>言語</dt><dd>日本語、英語、ドイツ語、フランス語、スペイン語、イタリア語、韓国語、ブラジルポルトガル語、簡体字中国語、繁体字中国語</dd></dl>
+<div class="cta"><p>Ostea<small>iPhone・iPad ／ 最初の5体は無料 ／ 広告なし</small></p><a class="btn" href="https://apps.apple.com/jp/app/id6822129347" target="_blank" rel="noopener">App Store で見る</a></div>
+<h2 id="support"><span id="ja"></span>サポート</h2><div class="support">
+<h3>よくある質問</h3>
+<h4>購入の復元</h4>
+<p>アプリの「設定」→「データ」→「購入の復元」で「復元」を押してください。別の端末で買った巻を開けます。</p>
 
-  <section id="ja" lang="ja" aria-labelledby="ja-title">
-    <h2 id="ja-title">日本語</h2>
-    <p>Ostea（オステア）は、骨を正しい位置にはめて骨格標本を組み立てるパズルです。</p>
+<h4>別の端末で続きを遊ぶ</h4>
+<p>iCloud を使える iPhone・iPad では、アプリの「設定」→「データ」→「iCloudで同期」をオンにすると、進み具合や設定を同期できます。両方の端末で同じ Apple アカウントの iCloud を使い、同期をオンにしてください。</p>
+<p>「最後の同期」の表示で同期の状態を確認できます。同期できないときは、通信と iCloud の設定を確認してください。</p>
 
-    <h3>よくある質問</h3>
-    <h4>購入の復元</h4>
-    <p>アプリの「設定」→「データ」→「購入の復元」で「復元」を押してください。別の端末で買った巻を開けます。</p>
+<h4>音や振動を切る</h4>
+<p>アプリの「設定」→「音と振動」で「効果音」「自然の音」「振動」をそれぞれオフにできます。振動は対応する端末のみで動作します。</p>
 
-    <h4>別の端末で続きを遊ぶ</h4>
-    <p>iCloud を使える iPhone・iPad では、アプリの「設定」→「データ」→「iCloudで同期」をオンにすると、進み具合や設定を同期できます。両方の端末で同じ Apple アカウントの iCloud を使い、同期をオンにしてください。</p>
-    <p>「最後の同期」の表示で同期の状態を確認できます。同期できないときは、通信と iCloud の設定を確認してください。</p>
+<h4>対応している言語</h4>
+<p>日本語、英語、ドイツ語、フランス語、スペイン語、韓国語、ポルトガル語（ブラジル）、イタリア語、中国語（繁体字）、中国語（簡体字）の10言語です。「設定」→「表示」→「言語」で変更できます。</p>
 
-    <h4>音や振動を切る</h4>
-    <p>アプリの「設定」→「音と振動」で「効果音」「自然の音」「振動」をそれぞれオフにできます。振動は対応する端末のみで動作します。</p>
+<h4>問題を見つけたとき</h4>
+<p>アプリの「設定」→「サポート」→「お問い合わせ」から、種類で「不具合」を選び、起きたことと操作の手順をお知らせください。標本や画面の名前、端末の機種も書いていただくと、確認に役立ちます。</p>
 
-    <h4>対応している言語</h4>
-    <p>日本語、英語、ドイツ語、フランス語、スペイン語、韓国語、ポルトガル語（ブラジル）、イタリア語、中国語（繁体字）、中国語（簡体字）の10言語です。「設定」→「表示」→「言語」で変更できます。</p>
+<h3>お問い合わせ</h3>
+<div class="contact">
+<p>アプリの「設定」→「サポート」→「お問い合わせ」から送れます。種類は「不具合」「ご要望」「その他」から選べます。本文は5000字まで、返信用のメールアドレスは任意です。返信が必要な場合は入力してください。</p>
+<p>メールでも受け付けています。アプリから送れないときも、こちらをご利用ください。<br><a href="mailto:support@hakumai-studio.com">support@hakumai-studio.com</a></p>
+</div>
 
-    <h4>問題を見つけたとき</h4>
-    <p>アプリの「設定」→「サポート」→「お問い合わせ」から、種類で「不具合」を選び、起きたことと操作の手順をお知らせください。標本や画面の名前、端末の機種も書いていただくと、確認に役立ちます。</p>
-
-    <h3>お問い合わせ</h3>
-    <div class="contact">
-      <p>アプリの「設定」→「サポート」→「お問い合わせ」から送れます。種類は「不具合」「ご要望」「その他」から選べます。本文は5000字まで、返信用のメールアドレスは任意です。返信が必要な場合は入力してください。</p>
-      <p>メールでも受け付けています。アプリから送れないときも、こちらをご利用ください。<br><a href="mailto:support@hakumai-studio.com">support@hakumai-studio.com</a></p>
-    </div>
-
-    <h3>プライバシーポリシー</h3>
-    <p>データの取り扱いは、<a href="/privacy/ostea/">Ostea プライバシーポリシー</a>をご覧ください。</p>
-  </section>
-
-  <section id="en" lang="en" aria-labelledby="en-title">
-    <h2 id="en-title">English</h2>
-    <p>Ostea is a puzzle game in which you fit bones into place to rebuild skeleton specimens.</p>
-
-    <h3>Frequently asked questions</h3>
-    <h4>Restore purchases</h4>
-    <p>In the app, open Settings → Data → Restore purchases and tap Restore purchases. This unlocks volumes you bought on another device.</p>
-
-    <h4>Continue on another device</h4>
-    <p>On iPhone and iPad with iCloud available, turn on Settings → Data → Sync with iCloud in the app to sync your progress and settings. Use the same Apple Account for iCloud on both devices and enable sync on both.</p>
-    <p>Check Last synced to see the sync status. If syncing fails, check your connection and iCloud settings.</p>
-
-    <h4>Turn off sounds or vibration</h4>
-    <p>In Settings → Sound &amp; haptics, you can turn off Sound effects, Nature sounds and Vibration individually. Vibration works on supported devices only.</p>
-
-    <h4>Supported languages</h4>
-    <p>Ostea supports 10 languages: Japanese, English, German, French, Spanish, Korean, Portuguese (Brazil), Italian, Traditional Chinese and Simplified Chinese. Change the language in Settings → Display → Language.</p>
-
-    <h4>Report a problem</h4>
-    <p>Open Settings → Support → Contact us in the app, choose Bug, and describe what happened and the steps you took. Including the specimen or screen name and your device model helps us investigate.</p>
-
-    <h3>Contact us</h3>
-    <div class="contact">
-      <p>Open Settings → Support → Contact us in the app. Choose Bug, Request or Other and enter a message of up to 5000 characters. The reply email address is optional; please enter it if you need a reply.</p>
-      <p>You can also email us, including if you cannot send a message from the app.<br><a href="mailto:support@hakumai-studio.com">support@hakumai-studio.com</a></p>
-    </div>
-
-    <h3>Privacy policy</h3>
-    <p>For details on how data is handled, read the <a href="/privacy/ostea/#en">Ostea Privacy Policy</a>.</p>
-  </section>
-
-  <footer>Ostea · <a href="/">Hakumai Studio</a></footer>
+<h3>プライバシーポリシー</h3>
+<p>データの取り扱いは、<a href="/privacy/ostea/">Ostea プライバシーポリシー</a>をご覧ください。</p>
+</div>
+<h2 id="links">関連ページ</h2><ul class="links"><li><a href="/ostea/models/">3Dモデルの出典と配布</a></li><li><a href="/privacy/ostea/">プライバシーポリシー</a></li><li><a href="/ostea/press/">プレスキット(報道・紹介の方へ)</a></li></ul>
+<p class="note" style="margin-top:28px">骨格の3Dモデルの成り立ちと出典は、標本ごとにアプリ内に載せています。図鑑の絵と背景の絵は、画像生成AIを使って制作しています。</p>
+<footer><p>© 2026 <a href="/">Hakumai Studio</a></p><p>Apple、App Store、iPhone、iPad は Apple Inc. の商標です。</p></footer>
 </main>
+<script>if(location.hash==="#en")location.replace("/ostea/en/#support")</script>
 </body>
 </html>
