@@ -10,6 +10,7 @@ Ostea プレスキット
 対応言語: 日本語、英語、ドイツ語、フランス語、スペイン語、イタリア語、韓国語、ブラジルポルトガル語、簡体字中国語、繁体字中国語
 開発: Hakumai Studio(個人開発)
 App Store: https://apps.apple.com/jp/app/id6822129347
+ウェブ体験版: https://hakumai-studio.com/ostea/try/(トリケラトプス1体の組み立てを、ブラウザで試せます)
 お問い合わせ: contact@hakumai-studio.com
 
 Ostea について

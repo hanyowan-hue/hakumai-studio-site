@@ -10,6 +10,7 @@ Content: 36 skeletons in 5 volumes; Bone quiz with 49 questions across 34 animal
 Languages: English, Japanese, German, French, Spanish, Italian, Korean, Brazilian Portuguese, Simplified Chinese, Traditional Chinese
 Developer: Hakumai Studio (solo developer)
 App Store: https://apps.apple.com/app/id6822129347
+Web trial: https://hakumai-studio.com/ostea/try/ (assemble the Triceratops in your browser)
 Contact: contact@hakumai-studio.com
 
 About Ostea
