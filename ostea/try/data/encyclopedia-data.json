@@ -1,0 +1,2559 @@
+{
+  "version": 1,
+  "regionGeometry": {
+    "coordinateOrder": "longitude-latitude",
+    "crs": "EPSG:4326",
+    "precision": "schematic",
+    "polygonFormat": "array-of-closed-exterior-rings",
+    "mapReference": "present-day",
+    "surfaceClipping": {
+      "land": "land",
+      "marine": "water",
+      "coastal": "none",
+      "paleo-marine": "none"
+    },
+    "note": "@i18n:encyclopedia.regionGeometry.note"
+  },
+  "regions": {
+    "north-america": {
+      "name": "@i18n:encyclopedia.regions.north-america.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -168,
+            72
+          ],
+          [
+            -130,
+            72
+          ],
+          [
+            -110,
+            83
+          ],
+          [
+            -52,
+            60
+          ],
+          [
+            -60,
+            47
+          ],
+          [
+            -82,
+            25
+          ],
+          [
+            -77,
+            8
+          ],
+          [
+            -98,
+            16
+          ],
+          [
+            -117,
+            32
+          ],
+          [
+            -130,
+            55
+          ],
+          [
+            -168,
+            60
+          ],
+          [
+            -168,
+            72
+          ]
+        ]
+      ]
+    },
+    "south-america": {
+      "name": "@i18n:encyclopedia.regions.south-america.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -82,
+            12
+          ],
+          [
+            -60,
+            12
+          ],
+          [
+            -35,
+            -5
+          ],
+          [
+            -50,
+            -28
+          ],
+          [
+            -67,
+            -56
+          ],
+          [
+            -76,
+            -40
+          ],
+          [
+            -82,
+            -5
+          ],
+          [
+            -82,
+            12
+          ]
+        ]
+      ]
+    },
+    "europe": {
+      "name": "@i18n:encyclopedia.regions.europe.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -12,
+            35
+          ],
+          [
+            45,
+            35
+          ],
+          [
+            45,
+            72
+          ],
+          [
+            -12,
+            72
+          ],
+          [
+            -12,
+            35
+          ]
+        ]
+      ]
+    },
+    "asia": {
+      "name": "@i18n:encyclopedia.regions.asia.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            35,
+            72
+          ],
+          [
+            180,
+            72
+          ],
+          [
+            180,
+            50
+          ],
+          [
+            145,
+            44
+          ],
+          [
+            140,
+            30
+          ],
+          [
+            130,
+            5
+          ],
+          [
+            125,
+            -10
+          ],
+          [
+            95,
+            -10
+          ],
+          [
+            70,
+            5
+          ],
+          [
+            42,
+            12
+          ],
+          [
+            35,
+            40
+          ],
+          [
+            35,
+            72
+          ]
+        ]
+      ]
+    },
+    "africa": {
+      "name": "@i18n:encyclopedia.regions.africa.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -18,
+            37
+          ],
+          [
+            12,
+            38
+          ],
+          [
+            35,
+            32
+          ],
+          [
+            52,
+            12
+          ],
+          [
+            44,
+            -13
+          ],
+          [
+            35,
+            -35
+          ],
+          [
+            18,
+            -35
+          ],
+          [
+            8,
+            -5
+          ],
+          [
+            -18,
+            12
+          ],
+          [
+            -18,
+            37
+          ]
+        ],
+        [
+          [
+            43,
+            -26
+          ],
+          [
+            51,
+            -26
+          ],
+          [
+            51,
+            -12
+          ],
+          [
+            43,
+            -12
+          ],
+          [
+            43,
+            -26
+          ]
+        ]
+      ]
+    },
+    "australia-oceania": {
+      "name": "@i18n:encyclopedia.regions.australia-oceania.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            112,
+            -44
+          ],
+          [
+            155,
+            -44
+          ],
+          [
+            155,
+            -10
+          ],
+          [
+            130,
+            -5
+          ],
+          [
+            112,
+            -10
+          ],
+          [
+            112,
+            -44
+          ]
+        ],
+        [
+          [
+            155,
+            -48
+          ],
+          [
+            180,
+            -48
+          ],
+          [
+            180,
+            25
+          ],
+          [
+            155,
+            25
+          ],
+          [
+            155,
+            -48
+          ]
+        ],
+        [
+          [
+            -180,
+            -25
+          ],
+          [
+            -130,
+            -25
+          ],
+          [
+            -130,
+            25
+          ],
+          [
+            -180,
+            25
+          ],
+          [
+            -180,
+            -25
+          ]
+        ],
+        [
+          [
+            130,
+            -12
+          ],
+          [
+            155,
+            -12
+          ],
+          [
+            155,
+            0
+          ],
+          [
+            130,
+            0
+          ],
+          [
+            130,
+            -12
+          ]
+        ]
+      ]
+    },
+    "north-america-west": {
+      "name": "@i18n:encyclopedia.regions.north-america-west.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -120,
+            30
+          ],
+          [
+            -99,
+            30
+          ],
+          [
+            -99,
+            55
+          ],
+          [
+            -120,
+            55
+          ],
+          [
+            -120,
+            30
+          ]
+        ]
+      ]
+    },
+    "north-america-morrison": {
+      "name": "@i18n:encyclopedia.regions.north-america-morrison.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -116,
+            32
+          ],
+          [
+            -102,
+            32
+          ],
+          [
+            -102,
+            49
+          ],
+          [
+            -116,
+            49
+          ],
+          [
+            -116,
+            32
+          ]
+        ]
+      ]
+    },
+    "patagonia-chubut": {
+      "name": "@i18n:encyclopedia.regions.patagonia-chubut.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -72,
+            -47
+          ],
+          [
+            -64,
+            -47
+          ],
+          [
+            -64,
+            -41
+          ],
+          [
+            -72,
+            -41
+          ],
+          [
+            -72,
+            -47
+          ]
+        ]
+      ]
+    },
+    "africa-northern-giraffe-central-east": {
+      "name": "@i18n:encyclopedia.regions.africa-northern-giraffe-central-east.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            9,
+            -2
+          ],
+          [
+            40,
+            -2
+          ],
+          [
+            40,
+            16
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            9,
+            -2
+          ]
+        ]
+      ]
+    },
+    "africa-niger": {
+      "name": "@i18n:encyclopedia.regions.africa-niger.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            1,
+            12
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            1,
+            17
+          ],
+          [
+            1,
+            12
+          ]
+        ]
+      ]
+    },
+    "africa-subsaharan": {
+      "name": "@i18n:encyclopedia.regions.africa-subsaharan.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -18,
+            18
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            42,
+            14
+          ],
+          [
+            52,
+            12
+          ],
+          [
+            44,
+            -13
+          ],
+          [
+            35,
+            -35
+          ],
+          [
+            18,
+            -35
+          ],
+          [
+            8,
+            -5
+          ],
+          [
+            -18,
+            12
+          ],
+          [
+            -18,
+            18
+          ]
+        ]
+      ]
+    },
+    "africa-sahara": {
+      "name": "@i18n:encyclopedia.regions.africa-sahara.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -17,
+            17
+          ],
+          [
+            32,
+            17
+          ],
+          [
+            32,
+            30
+          ],
+          [
+            -17,
+            30
+          ],
+          [
+            -17,
+            17
+          ]
+        ]
+      ]
+    },
+    "africa-central-forest": {
+      "name": "@i18n:encyclopedia.regions.africa-central-forest.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            8,
+            -6
+          ],
+          [
+            31,
+            -6
+          ],
+          [
+            31,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            -6
+          ]
+        ]
+      ]
+    },
+    "africa-northwest": {
+      "name": "@i18n:encyclopedia.regions.africa-northwest.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -12,
+            27
+          ],
+          [
+            10,
+            27
+          ],
+          [
+            10,
+            37
+          ],
+          [
+            -12,
+            37
+          ],
+          [
+            -12,
+            27
+          ]
+        ]
+      ]
+    },
+    "iran": {
+      "name": "@i18n:encyclopedia.regions.iran.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            44,
+            25
+          ],
+          [
+            64,
+            25
+          ],
+          [
+            64,
+            40
+          ],
+          [
+            44,
+            40
+          ],
+          [
+            44,
+            25
+          ]
+        ]
+      ]
+    },
+    "asia-west": {
+      "name": "@i18n:encyclopedia.regions.asia-west.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            35,
+            12
+          ],
+          [
+            65,
+            12
+          ],
+          [
+            65,
+            45
+          ],
+          [
+            35,
+            45
+          ],
+          [
+            35,
+            12
+          ]
+        ]
+      ]
+    },
+    "asia-south": {
+      "name": "@i18n:encyclopedia.regions.asia-south.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            60,
+            5
+          ],
+          [
+            82,
+            5
+          ],
+          [
+            92,
+            20
+          ],
+          [
+            92,
+            30
+          ],
+          [
+            70,
+            37
+          ],
+          [
+            60,
+            28
+          ],
+          [
+            60,
+            5
+          ]
+        ]
+      ]
+    },
+    "asia-southeast": {
+      "name": "@i18n:encyclopedia.regions.asia-southeast.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            92,
+            28
+          ],
+          [
+            110,
+            25
+          ],
+          [
+            122,
+            20
+          ],
+          [
+            142,
+            0
+          ],
+          [
+            142,
+            -11
+          ],
+          [
+            95,
+            -11
+          ],
+          [
+            92,
+            6
+          ],
+          [
+            92,
+            28
+          ]
+        ]
+      ]
+    },
+    "asia-east": {
+      "name": "@i18n:encyclopedia.regions.asia-east.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            95,
+            20
+          ],
+          [
+            145,
+            20
+          ],
+          [
+            145,
+            55
+          ],
+          [
+            95,
+            55
+          ],
+          [
+            95,
+            20
+          ]
+        ]
+      ]
+    },
+    "asia-far-east": {
+      "name": "@i18n:encyclopedia.regions.asia-far-east.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            125,
+            40
+          ],
+          [
+            142,
+            40
+          ],
+          [
+            142,
+            53
+          ],
+          [
+            125,
+            53
+          ],
+          [
+            125,
+            40
+          ]
+        ]
+      ]
+    },
+    "eurasia-north": {
+      "name": "@i18n:encyclopedia.regions.eurasia-north.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -12,
+            45
+          ],
+          [
+            90,
+            45
+          ],
+          [
+            90,
+            77
+          ],
+          [
+            -12,
+            77
+          ],
+          [
+            -12,
+            45
+          ]
+        ],
+        [
+          [
+            90,
+            45
+          ],
+          [
+            180,
+            45
+          ],
+          [
+            180,
+            77
+          ],
+          [
+            90,
+            77
+          ],
+          [
+            90,
+            45
+          ]
+        ]
+      ]
+    },
+    "north-america-north": {
+      "name": "@i18n:encyclopedia.regions.north-america-north.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -168,
+            45
+          ],
+          [
+            -55,
+            45
+          ],
+          [
+            -55,
+            73
+          ],
+          [
+            -168,
+            73
+          ],
+          [
+            -168,
+            45
+          ]
+        ]
+      ]
+    },
+    "eurasia-giant-deer": {
+      "name": "@i18n:encyclopedia.regions.eurasia-giant-deer.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -12,
+            35
+          ],
+          [
+            110,
+            35
+          ],
+          [
+            110,
+            62
+          ],
+          [
+            -12,
+            62
+          ],
+          [
+            -12,
+            35
+          ]
+        ]
+      ]
+    },
+    "europe-southwest": {
+      "name": "@i18n:encyclopedia.regions.europe-southwest.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            -10,
+            35
+          ],
+          [
+            6,
+            35
+          ],
+          [
+            6,
+            47
+          ],
+          [
+            -10,
+            47
+          ],
+          [
+            -10,
+            35
+          ]
+        ]
+      ]
+    },
+    "australia-east": {
+      "name": "@i18n:encyclopedia.regions.australia-east.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            135,
+            -44
+          ],
+          [
+            154,
+            -44
+          ],
+          [
+            154,
+            -10
+          ],
+          [
+            135,
+            -10
+          ],
+          [
+            135,
+            -44
+          ]
+        ]
+      ]
+    },
+    "australia-north": {
+      "name": "@i18n:encyclopedia.regions.australia-north.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            112,
+            -26
+          ],
+          [
+            155,
+            -26
+          ],
+          [
+            155,
+            -10
+          ],
+          [
+            112,
+            -10
+          ],
+          [
+            112,
+            -26
+          ]
+        ]
+      ]
+    },
+    "mauritius": {
+      "name": "@i18n:encyclopedia.regions.mauritius.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            57.2,
+            -20.6
+          ],
+          [
+            57.9,
+            -20.6
+          ],
+          [
+            57.9,
+            -19.9
+          ],
+          [
+            57.2,
+            -19.9
+          ],
+          [
+            57.2,
+            -20.6
+          ]
+        ]
+      ]
+    },
+    "indian-ocean-islands": {
+      "name": "@i18n:encyclopedia.regions.indian-ocean-islands.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            43,
+            -26
+          ],
+          [
+            61,
+            -26
+          ],
+          [
+            61,
+            -4
+          ],
+          [
+            43,
+            -4
+          ],
+          [
+            43,
+            -26
+          ]
+        ],
+        [
+          [
+            70,
+            -10
+          ],
+          [
+            75,
+            -10
+          ],
+          [
+            75,
+            8
+          ],
+          [
+            70,
+            8
+          ],
+          [
+            70,
+            -10
+          ]
+        ]
+      ]
+    },
+    "western-pacific-islands": {
+      "name": "@i18n:encyclopedia.regions.western-pacific-islands.name",
+      "surface": "land",
+      "polygons": [
+        [
+          [
+            130,
+            -25
+          ],
+          [
+            180,
+            -25
+          ],
+          [
+            180,
+            25
+          ],
+          [
+            130,
+            25
+          ],
+          [
+            130,
+            -25
+          ]
+        ],
+        [
+          [
+            -180,
+            -25
+          ],
+          [
+            -170,
+            -25
+          ],
+          [
+            -170,
+            0
+          ],
+          [
+            -180,
+            0
+          ],
+          [
+            -180,
+            -25
+          ]
+        ]
+      ]
+    },
+    "atlantic": {
+      "name": "@i18n:encyclopedia.regions.atlantic.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            -70,
+            65
+          ],
+          [
+            -5,
+            65
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            20,
+            -60
+          ],
+          [
+            -70,
+            -60
+          ],
+          [
+            -82,
+            10
+          ],
+          [
+            -100,
+            30
+          ],
+          [
+            -70,
+            65
+          ]
+        ]
+      ]
+    },
+    "pacific": {
+      "name": "@i18n:encyclopedia.regions.pacific.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            110,
+            -60
+          ],
+          [
+            180,
+            -60
+          ],
+          [
+            180,
+            66
+          ],
+          [
+            130,
+            66
+          ],
+          [
+            110,
+            0
+          ],
+          [
+            110,
+            -60
+          ]
+        ],
+        [
+          [
+            -180,
+            -60
+          ],
+          [
+            -70,
+            -60
+          ],
+          [
+            -80,
+            10
+          ],
+          [
+            -100,
+            30
+          ],
+          [
+            -168,
+            66
+          ],
+          [
+            -180,
+            66
+          ],
+          [
+            -180,
+            -60
+          ]
+        ]
+      ]
+    },
+    "indian": {
+      "name": "@i18n:encyclopedia.regions.indian.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            20,
+            -60
+          ],
+          [
+            120,
+            -60
+          ],
+          [
+            120,
+            -10
+          ],
+          [
+            100,
+            5
+          ],
+          [
+            80,
+            28
+          ],
+          [
+            45,
+            28
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            20,
+            -60
+          ]
+        ]
+      ]
+    },
+    "arctic": {
+      "name": "@i18n:encyclopedia.regions.arctic.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            -180,
+            66
+          ],
+          [
+            -60,
+            66
+          ],
+          [
+            -60,
+            90
+          ],
+          [
+            -180,
+            90
+          ],
+          [
+            -180,
+            66
+          ]
+        ],
+        [
+          [
+            -60,
+            66
+          ],
+          [
+            60,
+            66
+          ],
+          [
+            60,
+            90
+          ],
+          [
+            -60,
+            90
+          ],
+          [
+            -60,
+            66
+          ]
+        ],
+        [
+          [
+            60,
+            66
+          ],
+          [
+            180,
+            66
+          ],
+          [
+            180,
+            90
+          ],
+          [
+            60,
+            90
+          ],
+          [
+            60,
+            66
+          ]
+        ]
+      ]
+    },
+    "southern-ocean": {
+      "name": "@i18n:encyclopedia.regions.southern-ocean.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            -180,
+            -78
+          ],
+          [
+            -60,
+            -78
+          ],
+          [
+            -60,
+            -60
+          ],
+          [
+            -180,
+            -60
+          ],
+          [
+            -180,
+            -78
+          ]
+        ],
+        [
+          [
+            -60,
+            -78
+          ],
+          [
+            60,
+            -78
+          ],
+          [
+            60,
+            -60
+          ],
+          [
+            -60,
+            -60
+          ],
+          [
+            -60,
+            -78
+          ]
+        ],
+        [
+          [
+            60,
+            -78
+          ],
+          [
+            180,
+            -78
+          ],
+          [
+            180,
+            -60
+          ],
+          [
+            60,
+            -60
+          ],
+          [
+            60,
+            -78
+          ]
+        ]
+      ]
+    },
+    "atlantic-warm-temperate": {
+      "name": "@i18n:encyclopedia.regions.atlantic-warm-temperate.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            -80,
+            55
+          ],
+          [
+            -5,
+            55
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            20,
+            -55
+          ],
+          [
+            -70,
+            -55
+          ],
+          [
+            -82,
+            10
+          ],
+          [
+            -100,
+            30
+          ],
+          [
+            -80,
+            55
+          ]
+        ]
+      ]
+    },
+    "pacific-warm-temperate": {
+      "name": "@i18n:encyclopedia.regions.pacific-warm-temperate.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            110,
+            -55
+          ],
+          [
+            180,
+            -55
+          ],
+          [
+            180,
+            55
+          ],
+          [
+            130,
+            55
+          ],
+          [
+            110,
+            0
+          ],
+          [
+            110,
+            -55
+          ]
+        ],
+        [
+          [
+            -180,
+            -55
+          ],
+          [
+            -70,
+            -55
+          ],
+          [
+            -80,
+            10
+          ],
+          [
+            -100,
+            30
+          ],
+          [
+            -130,
+            55
+          ],
+          [
+            -180,
+            55
+          ],
+          [
+            -180,
+            -55
+          ]
+        ]
+      ]
+    },
+    "indian-warm-temperate": {
+      "name": "@i18n:encyclopedia.regions.indian-warm-temperate.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            20,
+            -55
+          ],
+          [
+            120,
+            -55
+          ],
+          [
+            120,
+            -10
+          ],
+          [
+            100,
+            5
+          ],
+          [
+            80,
+            28
+          ],
+          [
+            45,
+            28
+          ],
+          [
+            35,
+            0
+          ],
+          [
+            20,
+            -55
+          ]
+        ]
+      ]
+    },
+    "mediterranean": {
+      "name": "@i18n:encyclopedia.regions.mediterranean.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            -6,
+            30
+          ],
+          [
+            37,
+            30
+          ],
+          [
+            37,
+            46
+          ],
+          [
+            -6,
+            46
+          ],
+          [
+            -6,
+            30
+          ]
+        ]
+      ]
+    },
+    "africa-south-coastal-waters": {
+      "name": "@i18n:encyclopedia.regions.africa-south-coastal-waters.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            10,
+            -22
+          ],
+          [
+            16,
+            -22
+          ],
+          [
+            19,
+            -31
+          ],
+          [
+            28,
+            -35
+          ],
+          [
+            28,
+            -39
+          ],
+          [
+            16,
+            -39
+          ],
+          [
+            10,
+            -31
+          ],
+          [
+            10,
+            -22
+          ]
+        ]
+      ]
+    },
+    "arctic-narwhal": {
+      "name": "@i18n:encyclopedia.regions.arctic-narwhal.name",
+      "surface": "marine",
+      "polygons": [
+        [
+          [
+            -100,
+            60
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            60,
+            85
+          ],
+          [
+            -100,
+            85
+          ],
+          [
+            -100,
+            60
+          ]
+        ]
+      ]
+    },
+    "western-atlantic-tropical-coasts": {
+      "name": "@i18n:encyclopedia.regions.western-atlantic-tropical-coasts.name",
+      "surface": "coastal",
+      "polygons": [
+        [
+          [
+            -98,
+            30
+          ],
+          [
+            -80,
+            38
+          ],
+          [
+            -75,
+            28
+          ],
+          [
+            -60,
+            23
+          ],
+          [
+            -48,
+            5
+          ],
+          [
+            -32,
+            -8
+          ],
+          [
+            -40,
+            -12
+          ],
+          [
+            -60,
+            -2
+          ],
+          [
+            -80,
+            8
+          ],
+          [
+            -90,
+            18
+          ],
+          [
+            -98,
+            30
+          ]
+        ]
+      ]
+    },
+    "north-america-cretaceous-seaway": {
+      "name": "@i18n:encyclopedia.regions.north-america-cretaceous-seaway.name",
+      "surface": "paleo-marine",
+      "polygons": [
+        [
+          [
+            -107,
+            30
+          ],
+          [
+            -94,
+            30
+          ],
+          [
+            -94,
+            52
+          ],
+          [
+            -107,
+            52
+          ],
+          [
+            -107,
+            30
+          ]
+        ]
+      ]
+    }
+  },
+  "specimens": {
+    "0001": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0001.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0001.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0001.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0001.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0001.taxonomy.family",
+        "binomial": "Triceratops horridus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0001.habitat.text",
+        "regions": [
+          "north-america-west"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://www.dinosaur.pref.fukui.jp/dino/database/detail.php?id=1015&img=t",
+        "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html",
+        "https://jmapps.ne.jp/gifuhaku/det.html?data_id=123781"
+      ]
+    },
+    "0002": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0002.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0002.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0002.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0002.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0002.taxonomy.family",
+        "binomial": "Tyrannosaurus rex"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0002.habitat.text",
+        "regions": [
+          "north-america-west"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://australian.museum/learn/dinosaurs/fact-sheets/tyrannosaurus-rex/",
+        "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html",
+        "https://www.dinosaur.pref.fukui.jp/archive/Dinosaurs020.pdf",
+        "https://data.nhm.ac.uk/dataset/collection-specimens/resource/05ff2255-c38a-40c9-b657-4ccb55ab2feb/record/5479136/1581465600000"
+      ]
+    },
+    "0003": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0003.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0003.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0003.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0003.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0003.taxonomy.family",
+        "binomial": "Homo sapiens"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0003.habitat.text",
+        "regions": [
+          "north-america",
+          "south-america",
+          "europe",
+          "asia",
+          "africa",
+          "australia-oceania"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Homo_sapiens/"
+      ]
+    },
+    "0004": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0004.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0004.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0004.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0004.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0004.taxonomy.family",
+        "binomial": "Felidae"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0004.habitat.text",
+        "regions": [
+          "north-america",
+          "south-america",
+          "europe",
+          "asia",
+          "africa"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Felidae/"
+      ]
+    },
+    "0005": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0005.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0005.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0005.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0005.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0005.taxonomy.family",
+        "binomial": "Carnotaurus sastrei"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0005.habitat.text",
+        "regions": [
+          "patagonia-chubut"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://www.mnhn.fr/fr/carnotaurus-le-dinosaure-a-cornes",
+        "https://www.utadeo.edu.co/es/nuestra-produccion/observatorio-diseno-y-creacion/219671/cabezas-huecas",
+        "https://www.macnconicet.gob.ar/wp-content/uploads/2009-05-103.pdf",
+        "https://www.dinosaur.pref.fukui.jp/archive/Dinosaurs020.pdf",
+        "https://jmapps.ne.jp/gifuhaku/det.html?data_id=123781"
+      ]
+    },
+    "0006": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0006.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0006.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0006.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0006.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0006.taxonomy.family",
+        "binomial": "Stegosaurus stenops"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0006.habitat.text",
+        "regions": [
+          "north-america-morrison"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://jmapps.ne.jp/gifuhaku/det.html?data_id=123781",
+        "https://www.nhm.ac.uk/our-science/services/collections/palaeontology/dinosaurs.html",
+        "https://www.nhm.ac.uk/discover/dino-directory/Stegosaurus.html"
+      ]
+    },
+    "0007": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0007.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0007.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0007.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0007.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0007.taxonomy.family",
+        "binomial": "Giraffa camelopardalis"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0007.habitat.text",
+        "regions": [
+          "africa-northern-giraffe-central-east",
+          "africa-niger"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Giraffa_camelopardalis/",
+        "https://iucn.org/press-release/202508/four-giraffe-species-officially-recognised-major-conservation-reclassification",
+        "https://giraffeconservation.org/giraffe-species/northern-giraffe/",
+        "https://www.city.sapporo.jp/zoo/015-b.html"
+      ]
+    },
+    "0008": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0008.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0008.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0008.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0008.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0008.taxonomy.family",
+        "binomial": "Elephas maximus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0008.habitat.text",
+        "regions": [
+          "asia-south",
+          "asia-southeast"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Elephas_maximus/"
+      ]
+    },
+    "0009": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0009.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0009.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0009.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0009.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0009.taxonomy.family",
+        "binomial": "Tursiops truncatus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0009.habitat.text",
+        "regions": [
+          "atlantic-warm-temperate",
+          "pacific-warm-temperate",
+          "indian-warm-temperate",
+          "mediterranean"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Tursiops_truncatus/",
+        "https://www.kahaku.go.jp/research/db/zoology/marmam/pictorial_book/s_clymene.html"
+      ]
+    },
+    "0010": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0010.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0010.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0010.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0010.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0010.taxonomy.family",
+        "binomial": "Balaenoptera acutorostrata"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0010.habitat.text",
+        "regions": [
+          "atlantic",
+          "pacific",
+          "indian",
+          "arctic"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Balaenoptera_acutorostrata/",
+        "https://www.fisheries.noaa.gov/species/minke-whale",
+        "https://www.kahaku.go.jp/research/db/zoology/marmam/pictorial_book/s_clymene.html"
+      ]
+    },
+    "0011": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0011.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0011.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0011.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0011.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0011.taxonomy.family",
+        "binomial": "Mammuthus primigenius"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0011.habitat.text",
+        "regions": [
+          "eurasia-north",
+          "north-america-north"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://www.nhm.ac.uk/discover/were-all-mammoths-woolly.html",
+        "https://www.si.edu/object/mammuthus-primigenius-blumbach%3Anmnhpaleobiology_3447777"
+      ]
+    },
+    "0012": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0012.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0012.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0012.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0012.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0012.taxonomy.family",
+        "binomial": "Orcinus orca"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0012.habitat.text",
+        "regions": [
+          "atlantic",
+          "pacific",
+          "indian",
+          "arctic",
+          "southern-ocean"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Orcinus_orca/",
+        "https://www.kahaku.go.jp/research/db/zoology/marmam/pictorial_book/s_clymene.html"
+      ]
+    },
+    "0013": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0013.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0013.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0013.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0013.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0013.taxonomy.family",
+        "binomial": "Acinonyx jubatus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0013.habitat.text",
+        "regions": [
+          "africa-subsaharan",
+          "africa-sahara",
+          "iran"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Acinonyx_jubatus/",
+        "https://www.worldwildlife.org/species/cheetah/"
+      ]
+    },
+    "0014": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0014.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0014.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0014.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0014.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0014.taxonomy.family",
+        "binomial": "Panthera tigris"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0014.habitat.text",
+        "regions": [
+          "asia-south",
+          "asia-southeast",
+          "asia-far-east"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Panthera_tigris/"
+      ]
+    },
+    "0015": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0015.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0015.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0015.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0015.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0015.taxonomy.family",
+        "binomial": "Caretta caretta"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0015.habitat.text",
+        "regions": [
+          "atlantic-warm-temperate",
+          "pacific-warm-temperate",
+          "indian-warm-temperate",
+          "mediterranean"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Caretta_caretta/"
+      ]
+    },
+    "0016": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0016.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0016.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0016.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0016.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0016.taxonomy.family",
+        "binomial": "Spheniscus demersus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0016.habitat.text",
+        "regions": [
+          "africa-south-coastal-waters"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Spheniscus_demersus/"
+      ]
+    },
+    "0017": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0017.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0017.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0017.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0017.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0017.taxonomy.family",
+        "binomial": "Pteranodon"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0017.habitat.text",
+        "regions": [
+          "north-america-cretaceous-seaway"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://www.dinosaur.pref.fukui.jp/dino/database/detail.php?id=1057",
+        "https://www.dinosaur.pref.fukui.jp/special/pterosaur/tenjizone.html"
+      ]
+    },
+    "0018": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0018.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0018.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0018.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0018.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0018.taxonomy.family",
+        "binomial": "Monodon monoceros"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0018.habitat.text",
+        "regions": [
+          "arctic-narwhal"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Monodon_monoceros/",
+        "https://www.kahaku.go.jp/research/db/zoology/marmam/pictorial_book/s_clymene.html"
+      ]
+    },
+    "0019": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0019.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0019.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0019.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0019.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0019.taxonomy.family",
+        "binomial": "Trichechus manatus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0019.habitat.text",
+        "regions": [
+          "western-atlantic-tropical-coasts"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Trichechus_manatus/"
+      ]
+    },
+    "0020": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0020.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0020.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0020.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0020.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0020.taxonomy.family",
+        "binomial": "Macropus giganteus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0020.habitat.text",
+        "regions": [
+          "australia-east"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Macropus_giganteus/"
+      ]
+    },
+    "0021": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0021.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0021.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0021.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0021.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0021.taxonomy.family",
+        "binomial": "Panthera pardus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0021.habitat.text",
+        "regions": [
+          "africa",
+          "asia-west",
+          "asia-south",
+          "asia-southeast",
+          "asia-east"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Panthera_pardus/"
+      ]
+    },
+    "0022": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0022.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0022.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0022.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0022.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0022.taxonomy.family",
+        "binomial": "Otodus megalodon"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0022.habitat.text",
+        "regions": [
+          "atlantic-warm-temperate",
+          "pacific-warm-temperate",
+          "indian-warm-temperate",
+          "mediterranean"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://www.nhm.ac.uk/discover/megalodon--the-truth-about-the-largest-shark-that-ever-lived.html",
+        "https://shizen.spec.ed.jp/multidatabases/multidatabase_contents/detail/1312/1f37f65ab949ecad01b91d9cf643b0e2?frame_id=1260",
+        "https://www.tsm.toyama.toyama.jp/_ex/exfiles/bull/34/2011_01.pdf"
+      ]
+    },
+    "0023": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0023.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0023.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0023.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0023.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0023.taxonomy.family",
+        "binomial": "Raphus cucullatus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0023.habitat.text",
+        "regions": [
+          "mauritius"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html",
+        "https://eprints.soton.ac.uk/502670/1/zlae086.pdf"
+      ]
+    },
+    "0024": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0024.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0024.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0024.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0024.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0024.taxonomy.family",
+        "binomial": "Equus caballus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0024.habitat.text",
+        "regions": [
+          "north-america",
+          "south-america",
+          "europe",
+          "asia",
+          "africa",
+          "australia-oceania"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Equus_caballus/"
+      ]
+    },
+    "0025": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0025.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0025.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0025.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0025.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0025.taxonomy.family",
+        "binomial": "Gorilla sp."
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0025.habitat.text",
+        "regions": [
+          "africa-central-forest"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Gorilla/classification/",
+        "https://www.worldwildlife.org/species/gorilla/"
+      ]
+    },
+    "0026": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0026.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0026.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0026.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0026.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0026.taxonomy.family",
+        "binomial": "Oryctolagus cuniculus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0026.habitat.text",
+        "regions": [
+          "europe-southwest",
+          "africa-northwest"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Oryctolagus_cuniculus/"
+      ]
+    },
+    "0027": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0027.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0027.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0027.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0027.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0027.taxonomy.family",
+        "binomial": "Megaloceros giganteus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0027.habitat.text",
+        "regions": [
+          "eurasia-giant-deer"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://www.nhm.ac.uk/discover/irish-elk-giant-deer.html",
+        "https://www.si.edu/es/object/megaloceros-giganteus-blumenbach%3Anmnhpaleobiology_3447793",
+        "https://www.city.sapporo.jp/zoo/015-b.html"
+      ]
+    },
+    "0028": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0028.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0028.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0028.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0028.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0028.taxonomy.family",
+        "binomial": "Pteropus sp."
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0028.habitat.text",
+        "regions": [
+          "africa-subsaharan",
+          "asia-south",
+          "asia-southeast",
+          "australia-north",
+          "indian-ocean-islands",
+          "western-pacific-islands"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Pteropodidae/"
+      ]
+    },
+    "0031": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0031.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0031.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0031.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0031.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0031.taxonomy.family",
+        "binomial": "Camelus dromedarius"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0031.habitat.text",
+        "regions": [
+          "africa",
+          "asia"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Camelus_dromedarius/"
+      ]
+    },
+    "0032": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0032.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0032.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0032.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0032.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0032.taxonomy.family",
+        "binomial": "Melursus ursinus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0032.habitat.text",
+        "regions": [
+          "asia-south"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Melursus_ursinus/"
+      ]
+    },
+    "0033": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0033.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0033.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0033.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0033.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0033.taxonomy.family",
+        "binomial": "Tapirus terrestris"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0033.habitat.text",
+        "regions": [
+          "south-america"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Tapirus_terrestris/"
+      ]
+    },
+    "0034": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0034.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0034.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0034.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0034.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0034.taxonomy.family",
+        "binomial": "Dama dama"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0034.habitat.text",
+        "regions": [
+          "europe",
+          "asia"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Dama_dama/"
+      ]
+    },
+    "0035": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0035.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0035.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0035.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0035.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0035.taxonomy.family",
+        "binomial": "Papio hamadryas"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0035.habitat.text",
+        "regions": [
+          "africa",
+          "asia"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Papio_hamadryas/"
+      ]
+    },
+    "0036": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0036.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0036.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0036.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0036.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0036.taxonomy.family",
+        "binomial": "Puma concolor"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0036.habitat.text",
+        "regions": [
+          "north-america",
+          "south-america"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://animaldiversity.org/accounts/Puma_concolor/"
+      ]
+    },
+    "0037": {
+      "taxonomy": {
+        "kingdom": "@i18n:encyclopedia.specimens.0037.taxonomy.kingdom",
+        "phylum": "@i18n:encyclopedia.specimens.0037.taxonomy.phylum",
+        "class": "@i18n:encyclopedia.specimens.0037.taxonomy.class",
+        "order": "@i18n:encyclopedia.specimens.0037.taxonomy.order",
+        "family": "@i18n:encyclopedia.specimens.0037.taxonomy.family",
+        "binomial": "Sus domesticus"
+      },
+      "habitat": {
+        "text": "@i18n:encyclopedia.specimens.0037.habitat.text",
+        "regions": [
+          "europe",
+          "asia",
+          "africa",
+          "north-america",
+          "south-america",
+          "australia-oceania"
+        ],
+        "kind": "living"
+      },
+      "sources": [
+        "https://zooatlanta.org/animal/kunekune-pig/"
+      ]
+    },
+    "0038": {
+      "taxonomy": {
+        "kingdom": "@i18n:atlasV2.specimens.0038.taxonomy.kingdom",
+        "phylum": "@i18n:atlasV2.specimens.0038.taxonomy.phylum",
+        "class": "@i18n:atlasV2.specimens.0038.taxonomy.class",
+        "order": "@i18n:atlasV2.specimens.0038.taxonomy.order",
+        "family": "@i18n:atlasV2.specimens.0038.taxonomy.family",
+        "binomial": "Brachiosaurus altithorax"
+      },
+      "habitat": {
+        "text": "@i18n:atlasV2.specimens.0038.habitatText",
+        "regions": [
+          "north-america-morrison"
+        ],
+        "kind": "fossil"
+      },
+      "sources": [
+        "https://geology.utah.gov/apps/dino-database/pdf/riggs1904-structure-opisthocoelian-dinos.pdf",
+        "https://doi.org/10.1671/039.029.0309",
+        "https://doi.org/10.4202/app.01105.2023",
+        "https://www.nhm.ac.uk/discover/dino-directory/Brachiosaurus.html",
+        "https://paleobiodb.org/data1.2/occs/list.json?base_name=Brachiosaurus%20altithorax&show=coords,loc,ident&limit=5000"
+      ]
+    }
+  }
+}
