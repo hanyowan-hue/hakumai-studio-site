@@ -189,10 +189,11 @@
 <h3>お問い合わせ</h3>
 <p><a href="mailto:support@hakumai-studio.com">support@hakumai-studio.com</a></p>
 <h3>版の確認</h3>
-<p>起動時や一定時間を経た復帰時に、hakumai-studio.comの公開設定ファイルへHTTPSで通信し、取得した最低対応版・推奨版を端末内で比較します。アプリの版、歩数、利用者番号をこのリクエストの本文やパラメーターに付けません。Cookieとリファラーも送りません。最低対応版より古い場合は更新を求めます。確認の通信に失敗した場合は、その確認を理由に利用を止めません。標本の追加データは必要に応じてAppleまたはGoogleの配信サービスから取得します。評価をお願いするときはOSのストア機能を使います。</p>
+<p>起動時や一定時間を経た復帰時に、hakumai-studio.comの公開設定ファイルへHTTPSで通信し、取得した最低対応版・推奨版を端末内で比較します。アプリの版、歩数、利用者番号をこのリクエストの本文やパラメーターに付けません。Cookieとリファラーも送りません。最低対応版より古い場合は更新を求めます。確認の通信に失敗した場合は、その確認を理由に利用を止めません。同じ時に、アプリ内のお知らせを表示するため、hakumai-studio.comのお知らせのファイルもHTTPSで取得します。このリクエストにも、アプリの版、歩数、利用者番号、Cookie、リファラーを付けません。取得したお知らせは端末内に保存し、読んだかどうかも端末内だけで記録します。標本の追加データは必要に応じてAppleまたはGoogleの配信サービスから取得します。評価をお願いするときはOSのストア機能を使います。</p>
 <h3>使い方の記録</h3>
 <p>改善のため、本番のネイティブ版では使い方の記録を初期状態で送信します。送信先は当社が使用するGoogle Apps Scriptです。端末でランダムに作り保存する利用者番号、アプリの版、iOSかAndroidか、言語、インストールからの日数に、許可された種類の出来事だけを添えます。起動、初回案内の進行と完了、歩数読み取りの許可手続きの結果、初めて育てたこと・発見したこと、収蔵数の節目、主な画面の初回表示、ポスター保存、購入開始・完了の商品区分です。iOSの健康データ読み取り許可の可否は取得できず、不明として記録します。</p><p>分析には歩数、健康データ、標本ごとの個別記録、氏名、メール、自由入力の文、端末ID、広告IDを含めません。番号は実名ではありませんが、同じインストールの出来事をまとめられます。設定の「使い方の記録を送る」をオフにすると以後の送信を止め、未送信の記録も破棄します。過去に送った記録を削除する操作ではありません。広告や他社のアプリ・サイトをまたぐ追跡には使いません。</p>
 <h3>改定の記録</h3>
+<p>2026年12月2日：アプリ内のお知らせの取得についての説明を追加しました。</p>
 <p>2026年11月24日：使い方の記録、版確認、購入管理、お問い合わせ、表示の連携、停止と削除の説明を更新。カメラ、事業者、法的根拠、保存期間の記載を維持・補足しました。</p>
 </section>
 
@@ -258,10 +259,11 @@
 <h3>Contact</h3>
 <p><a href="mailto:support@hakumai-studio.com">support@hakumai-studio.com</a></p>
 <h3>Version checks</h3>
-<p>At launch and on returning after an interval, the app requests a public configuration file from hakumai-studio.com over HTTPS. It compares minimum and recommended versions locally. No app version, steps or user ID are included in the request body or parameters. Cookies and referrers are not sent. An older unsupported version requires an update. Failure to fetch the file does not itself block use. Extra specimen data is downloaded through Apple or Google delivery services when needed. Rating requests use the operating system’s store features.</p>
+<p>At launch and on returning after an interval, the app requests a public configuration file from hakumai-studio.com over HTTPS. It compares minimum and recommended versions locally. No app version, steps or user ID are included in the request body or parameters. Cookies and referrers are not sent. An older unsupported version requires an update. Failure to fetch the file does not itself block use. At the same times, the app also requests a public notices file from hakumai-studio.com over HTTPS to show in-app notices. This request likewise carries no app version, steps, user ID, cookies or referrer. Notices are stored on the device, and which ones you have read is recorded only on the device. Extra specimen data is downloaded through Apple or Google delivery services when needed. Rating requests use the operating system’s store features.</p>
 <h3>Usage records</h3>
 <p>In native production builds, usage reporting is on by default to help improve the app. Records go to Google Apps Script used by us. They contain a random user number generated and saved on your device, app version, iOS or Android, language, days since installation and only approved event types: launches, onboarding progress and completion, the step-permission procedure result, first growth and discovery, collection-count milestones, first visits to main screens, poster saves and product categories for purchase starts and completions. iOS does not reveal whether health read access was granted; this is recorded as unknown.</p><p>Analytics excludes steps, health data, individual specimen records, names, email, free text, device IDs and advertising IDs. The random number is not your real name, but lets events from the same installation be grouped. Turn off “Send usage records” in Settings to stop future reports and discard unsent records. This does not delete reports already sent. We do not use these records for advertising or tracking across other companies’ apps or sites.</p>
 <h3>Revision history</h3>
+<p>December 2, 2026: Added a description of how in-app notices are fetched.</p>
 <p>November 24, 2026: Updated usage reporting, version checks, purchase management, contact requests, display sharing, and controls and deletion. Retained and clarified camera use, operator details, legal bases and retention.</p>
 </section>
 
