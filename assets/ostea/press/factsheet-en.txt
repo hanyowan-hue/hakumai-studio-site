@@ -2,7 +2,7 @@ Ostea press kit
 
 Title: Ostea: 3D Skeleton Puzzle
 Genre: 3D skeleton puzzle (Puzzle / Education)
-Platforms: iPhone, iPad (iOS 15.0 or later); Android (7.0 or later)
+Platforms: iPhone, iPad (iOS 15.5 or later); Android (7.0 or later)
 Release date: iPhone and iPad: November 25, 2026; Android: December 5, 2026
 Latest version: 1.0.1 (adds the museum)
 Price: Free to download with 5 skeletons. 4 more volumes as one-time purchases. No ads, no subscriptions
