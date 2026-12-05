@@ -1,0 +1,37 @@
+StepMuseum press kit
+
+Title: StepMuseum: Walk & Collect
+Genre: Step counter / specimen collection
+Platforms: iPhone, Android
+Release date: Coming soon
+Price: Free to download with in-app purchases. No ads, no account needed
+Content: Up to 149 specimens: minerals, fossils, meteorites, insects and more
+Languages: English, Japanese, German, Spanish, French, Korean, Brazilian Portuguese, Simplified Chinese, Traditional Chinese
+Developer: Hakumai Studio (solo developer)
+App Store: https://apps.apple.com/app/id6825199718
+Google Play: https://play.google.com/store/apps/details?id=com.stepmuseum.app
+Contact: contact@hakumai-studio.com
+
+About StepMuseum
+A step counter app where your steps grow a rock, and breaking it open reveals a specimen, such as a mineral, fossil, meteorite or insect.
+
+EET 79001, a meteorite found in Antarctica, held trapped gas that matched the atmosphere of Mars. That gas was key evidence that the rock came from Mars. In StepMuseum, you can rotate a 3D model of this meteorite, based on data published by NASA, with your finger to view it from every angle.
+Choose a rock and a step goal, then walk. When the rock is fully grown, crack it open with a loupe to find a specimen. There are up to 149 specimens, most of them based on 3D scans of real specimens published by museums and other institutions.
+Display your finds on room shelves, on posters or in Home Screen widgets. Switch to black light to see fluorescent minerals glow. The app is free to download, with no ads and no account needed.
+
+Features
+- Real specimens, scanned in 3D: Most specimens are based on 3D scans of real specimens published by the Slovenian Museum of Natural History, the Yale Peabody Museum, NASA and others. Turn one with your finger, zoom in and look at the back. Each specimen comes with notes on its type, main components and where it was found.
+- Make them glow under black light: Switch the light and minerals that fluoresce under ultraviolet light start to glow. Ruby glows red. The glow colours are estimates based on 173 reference sources.
+- Meteorites from Mars and an asteroid: There are 18 meteorites. EET 79001, a Martian meteorite found in Antarctica, held trapped gas matching the atmosphere of Mars, which was key evidence that it came from Mars. A meteorite thought to come from the asteroid Vesta is in the collection too.
+- Walk, then break it open: Pick a rock and a step goal (5,000, 10,000, 20,000 or 30,000 steps), then walk. Steps carry over from day to day, and longer goals make rare specimens more likely. You don't know what's inside until you break it open.
+- Read the encyclopedia: Every specimen has an encyclopedia entry with natural history style illustrations. Some fossils also come with a reconstruction of the living animal.
+- Display them in rooms and posters: Your specimens fill the shelves of 5 rooms, including a study and a night laboratory. Turn a selection into a poster, or show a shelf of specimens in a Home Screen widget.
+- Cut gems and make jewelry: Rough gemstones can be cut into finished gems, then set in rings, necklaces and tiaras.
+- No ads, no sign-up: Free to download, with no ads and no account needed. Steps are only read from Apple Health or Android Health Connect and never leave the device. There are one-time theme purchases, single-use items and a subscription.
+
+Where the 3D specimens come from
+Most specimens are based on 3D scans of real specimens that museums and research institutions have published under Creative Commons (CC0 or CC BY). The main sources are the Slovenian Museum of Natural History, the Digital Atlas of Ancient Life, the Yale Peabody Museum and NASA Astromaterials 3D. Some were made from CT data, photographs and other references.
+None of these institutions endorses the app or was involved in supervising its development. Sources for every specimen are listed in the app under Settings > Credits.
+
+About Hakumai Studio
+Hakumai Studio is an independent studio in Japan run by one person, who made StepMuseum from concept through development.
