@@ -2,14 +2,15 @@ Ostea press kit
 
 Title: Ostea: 3D Skeleton Puzzle
 Genre: 3D skeleton puzzle (Puzzle / Education)
-Platforms: iPhone, iPad (iOS 15.0 or later)
-Release date: November 25, 2026
+Platforms: iPhone, iPad (iOS 15.0 or later); Android (7.0 or later)
+Release date: iPhone and iPad: November 25, 2026; Android: December 5, 2026
 Latest version: 1.0.1 (adds the museum)
 Price: Free to download with 5 skeletons. 4 more volumes as one-time purchases. No ads, no subscriptions
 Content: 36 skeletons in 5 volumes; Bone quiz with 49 questions across 34 animals
 Languages: English, Japanese, German, French, Spanish, Italian, Korean, Brazilian Portuguese, Simplified Chinese, Traditional Chinese
 Developer: Hakumai Studio (solo developer)
 App Store: https://apps.apple.com/app/id6822129347
+Google Play: https://play.google.com/store/apps/details?id=com.ostea.app
 Web trial: https://hakumai-studio.com/ostea/try/ (assemble the Triceratops in your browser)
 Contact: contact@hakumai-studio.com
 
@@ -24,9 +25,9 @@ Features
 - A museum that grows as you build: Version 1.0.1 adds a museum. The skeletons you assemble are displayed together in one great hall at close to life size, where you can walk around and view them. Tap the floor or a platform to walk closer, or use Overview to see the whole hall from above. Only the skeletons you have built stand on their platforms.
 - A Bone quiz about how animals lived: You answer three-choice questions while looking at the skeleton you just built: 49 questions across 34 animals. The teeth of an adult Tyrannosaurus, for example, were thick and deep-rooted, made for crushing the bones of its prey. Every answer comes with an explanation and a cited source.
 - Skeletons made from scans of university and museum specimens: Most of the skeletons come from 3D scans of skeleton specimens in university and museum collections. Others come from scans of display replicas, from medical CT data, or from reconstructed models. Each specimen states how it was made and lists its sources.
-- Playable by ear with VoiceOver: With VoiceOver on, you hear a clue written for each bone and choose where on the body it belongs. A wrong answer tells you which way to go, and a right one snaps the bone in with a sound and a haptic. Each bone you identify then appears and glows on a 3D skeleton at the top of the screen. Available in all 10 languages.
+- Playable by ear with VoiceOver: With VoiceOver on (iPhone and iPad), you hear a clue written for each bone and choose where on the body it belongs. A wrong answer tells you which way to go, and a right one snaps the bone in with a sound and a haptic. Each bone you identify then appears and glows on a 3D skeleton at the top of the screen. Available in all 10 languages. On Android, the puzzle can be played by ear with TalkBack, and the encyclopedia and the Bone quiz can be read with it too.
 - Take out a single bone to see its name and shape: Tap a bone in a finished skeleton to see its name and description, along with its Latin name. View this bone alone takes that single bone out for a closer look. Use Part names to display names such as head, neck and legs together.
-- The exhibition room or a habitat scene: Turn a finished skeleton to study it from any angle, in the exhibition room or in a scene of the animal's habitat, such as a forest or underwater. On supported devices, AR places it in your room at life size.
+- The exhibition room or a habitat scene: Turn a finished skeleton to study it from any angle, in the exhibition room or in a scene of the animal's habitat, such as a forest or underwater. On supported iPhone and iPad models, AR places it in your room at life size.
 - 36 skeletons, from dinosaurs to sea animals: Five volumes: First specimens (5, free), Dinosaurs and ancient creatures (9), Land animals (9), Sea animals (6), and Large animals of forests and grasslands (7).
 - Choose your difficulty: Play in Easy or Normal mode, and the Human also has Expert. Available levels vary by specimen. Turn on the timer only when you want it.
 - One-time purchases, no ads: The first volume is free. The other 4 volumes are one-time purchases, sold individually or as a bundle. There are no ads and no subscriptions.
