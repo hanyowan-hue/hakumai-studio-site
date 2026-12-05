@@ -29,6 +29,10 @@ Features
 - Cut gems and make jewelry: Rough gemstones can be cut into finished gems, then set in rings, necklaces and tiaras.
 - No ads, no sign-up: Free to download, with no ads and no account needed. Steps are only read from Apple Health or Android Health Connect and never leave the device. There are one-time theme purchases, single-use items and a subscription.
 
+From the developer
+"As a child, I collected pretty stones I found by the roadside and kept digging for fossils near my home. Finding a beautiful stone, or watching a fossil come out of the soil: I made this app because I wanted to keep enjoying that thrill today."
+(Developer, Hakumai Studio)
+
 Where the 3D specimens come from
 Most specimens are based on 3D scans of real specimens that museums and research institutions have published under Creative Commons (CC0 or CC BY). The main sources are the Slovenian Museum of Natural History, the Digital Atlas of Ancient Life, the Yale Peabody Museum and NASA Astromaterials 3D. Some were made from CT data, photographs and other references.
 None of these institutions endorses the app or was involved in supervising its development. Sources for every specimen are listed in the app under Settings > Credits.
