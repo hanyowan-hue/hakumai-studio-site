@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yoin Download test</title>
+  <style>:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#18181E;color:#F1F0F5;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic","Noto Sans JP","Segoe UI",sans-serif;line-height:1.75}
+main{width:min(760px,calc(100% - 32px));margin:40px auto;padding:clamp(20px,5vw,48px);background:#202028;border:1px solid #3A3A46;border-radius:18px}
+h1{margin:0 0 4px;font-size:clamp(30px,6vw,44px);line-height:1.2}
+h2{margin:40px 0 12px;padding-top:20px;border-top:1px solid #3A3A46;font-size:clamp(22px,3.8vw,28px)}
+h3{margin:26px 0 6px;font-size:18px}
+p,ul{margin:0 0 14px;color:#D9D7E3}ul{padding-left:1.3em}
+a{color:#A78BFA;font-weight:600}
+.lead{margin:0 0 20px;color:#B9B7C6}
+.language-nav{display:flex;gap:16px;margin-bottom:8px}
+.box{background:#24242D;border:1px solid #3A3A46;border-radius:14px;padding:16px 18px;margin:16px 0}
+video{width:100%;border-radius:12px;background:#000}
+.button{display:inline-block;background:#A78BFA;color:#12121A;font-weight:700;text-decoration:none;padding:12px 20px;border-radius:10px}
+footer{margin-top:40px;font-size:14px;color:#B9B7C6}</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Yoin</h1>
+    <p class="lead">保存の見本 / Download test</p>
+    <nav class="language-nav" aria-label="言語 / Language">
+      <a href="#ja" lang="ja">日本語</a>
+      <a href="#en" lang="en">English</a>
+    </nav>
+  </header>
+  <div class="box">
+    <p><a class="button" href="yoin-sample-cat.mp4" download>Download the sample video (mp4) / 見本の動画を保存</a></p>
+    <video src="yoin-sample-cat.mp4" controls playsinline muted></video>
+  </div>
+  <section id="ja" lang="ja" aria-labelledby="ja-title">
+    <h2 id="ja-title">日本語</h2>
+<p>Yoin のブラウザの保存を試すためのページです。上の動画は Wikimedia Commons の CC0 1.0(パブリックドメイン)で、誰でも、どんな目的でも、保存・再生してよい物です。Yoin の開発者 Hakumai Studio がこの複製を置き、保存を許可しています。</p>
+<p>上のボタンは保存のリンクです。下はページの中で再生するだけの動画で、Yoin はページで再生している動画を保存の対象にしません。</p>
+<p>出典: A male cat grooms a female kitten(2021)、ウィキ太郎、CC0 1.0、<a href="https://commons.wikimedia.org/wiki/File:A_male_cat_grooms_a_female_kitten_2021-08-25_August_25.webm">Wikimedia Commons</a>。12秒に切り出し、音を外しています。</p>
+  </section>
+
+  <section id="en" lang="en" aria-labelledby="en-title">
+    <h2 id="en-title">English</h2>
+<p>This page is for testing the download flow in Yoin's built-in browser. The video above is released under CC0 1.0 (public domain) on Wikimedia Commons and may be downloaded, stored and played by anyone, for any purpose. Hakumai Studio, the developer of Yoin, hosts this copy and explicitly authorizes downloading it.</p>
+<p>The button is a download link. The player below it only plays the video on the page; Yoin does not offer to save videos that play on a page.</p>
+<p>Source: A male cat grooms a female kitten (2021) by Wiki Taro, CC0 1.0, <a href="https://commons.wikimedia.org/wiki/File:A_male_cat_grooms_a_female_kitten_2021-08-25_August_25.webm">Wikimedia Commons</a>. Trimmed to 12 seconds, audio removed.</p>
+  </section>
+  <footer>Yoin · Hakumai Studio · <a href="/yoin/">サポート / Support</a> · <a href="/privacy/yoin/">プライバシーポリシー / Privacy Policy</a> · <a href="/terms/yoin/">利用規約 / Terms of Use</a></footer>
+</main>
+</body>
+</html>
