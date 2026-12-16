@@ -57,6 +57,12 @@ figcaption{padding:8px 12px;font-size:14px;display:flex;justify-content:space-be
 figcaption span{color:var(--muted)}
 figcaption a{white-space:nowrap}
 .note{color:var(--muted);font-size:14px}
+.cov{list-style:none;padding:0;margin:0;max-width:70ch;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden}
+.cov li{display:grid;grid-template-columns:9em 1fr;gap:4px 16px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.cov li:last-child{border-bottom:0}
+.cov-src{font-weight:600}.cov-src small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.cov a{min-width:0;overflow-wrap:anywhere}
+@media (max-width:560px){.cov li{grid-template-columns:1fr}}
 footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 @media (max-width:560px){.facts{grid-template-columns:1fr}.facts dt{border-bottom:0;padding-bottom:0}}
 </style>
@@ -122,6 +128,7 @@ footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);colo
 <section class="row flip plain"><div class="row-text"><h3>広告なし・登録なし</h3><p>基本無料で、広告はなく、アカウントの登録もいりません。歩数は iPhone のヘルスケアと Android の Health Connect から読み取るだけで、端末の外には送りません。テーマの買い切り、使い切りのアイテム、サブスクがあります。</p></div></section>
 </div>
 <h2 id="comment">開発者コメント</h2><blockquote class="quote"><p>私は道端のきれいな石を拾って集めたり、家の近くで化石を掘り続ける子供でした。きれいな石を見つけたとき、土の中から化石が出てきたとき、あのワクワクを今でも楽しめる形にしたいと思いこのアプリを作りました。</p><cite>Hakumai Studio 開発者</cite></blockquote>
+<h2 id="coverage">掲載記事</h2><p class="note">掲載いただいた記事です(新しい順)。</p><ul class="cov"><li><span class="cov-src">Paradaily<small>台湾</small></span><a href="https://news.para-daily.com/2026/12/16/stepmuseum-release-1216/" target="_blank" rel="noopener" lang="zh-Hant">走路就能挖到火星隕石！計步收藏 App《StepMuseum》上架，用步數養大石頭、敲開找出真實標本</a></li><li><span class="cov-src">ThisIsGame<small>韓国</small></span><a href="https://www.thisisgame.com/articles/434335" target="_blank" rel="noopener" lang="ko">남극 화성 운석까지 3D로, 걸음 수 앱 &#x27;StepMuseum&#x27; 출시</a></li><li><span class="cov-src">ComboCaster<small>ポルトガル</small></span><a href="https://www.combocaster.pt/2026/12/stepmuseum-coleciona-fosseis-ao-caminhar-ja-no-app-store-e-google-play/" target="_blank" rel="noopener" lang="pt">StepMuseum: coleciona fósseis ao caminhar, já no App Store e Google Play</a></li></ul>
 <h2 id="sources">標本の3Dデータの出どころ</h2><p class="wide">標本の多くは、博物館や研究機関などが Creative Commons(CC0 または CC BY)で公開している実物の3Dスキャンをもとにしています。主な公開元は、スロベニア自然史博物館、Digital Atlas of Ancient Life、イェール大学ピーボディ博物館、NASA Astromaterials 3D です。一部は、CTや写真資料などをもとに作っています。</p><p class="wide">各機関がこのアプリを推薦・監修しているものではありません。標本ごとの出典は、アプリの「設定」→「出典・ライセンス」に載せています。</p>
 <h2>Hakumai Studio について</h2><p class="wide">Hakumai Studio は、日本で個人が運営するインディー開発スタジオです。『StepMuseum』は、企画から開発まで一人で手がけました。</p>
 <h2>お問い合わせ</h2><p>報道・紹介に関するご連絡は <a href="mailto:contact@hakumai-studio.com">contact@hakumai-studio.com</a> へお願いします。</p>
