@@ -124,17 +124,18 @@
 <main>
 <h1>Miniwander Privacy Policy</h1>
 <p class="lead">This page explains how Miniwander handles your data.</p>
-<p class="meta"><span>Effective date: December 10, 2026</span><span>App: Miniwander</span></p>
+<p class="meta"><span>Effective date: December 19, 2026</span><span>App: Miniwander</span></p>
 <nav class="language-nav" aria-label="Language"><a href="#ja">日本語</a><a href="#en">English</a></nav>
 
 <section class="section" id="ja" lang="ja">
 <h2>日本語</h2>
-<p class="meta">施行日：2026年12月10日</p>
+<p class="meta">施行日：2026年12月19日</p>
 <p>Miniwander（以下「本アプリ」）は、歩数に応じて、世界の名所や空想の世界を描いた小さな立体模型（箱庭）を少しずつ建てるアプリです。アカウントや広告はなく、他社のアプリやサイトをまたいで利用者を追跡しません。</p>
 <h3>取得・利用する情報</h3>
 <ul>
 <li>工事の進み具合、集めた作品、歩数の履歴、設定は端末内に保存します。<strong>実際に歩いた歩数は当社のサーバーに送りません。</strong></li>
 <li>購入機能を提供する版で取り扱う情報は、下の「購入」をご覧ください。</li>
+<li>「つくる」（AI 注文）を使う場合に扱う情報は、下の「つくる」（AI 注文）の段をご覧ください。</li>
 </ul>
 <p>本アプリは、氏名、位置情報、端末の連絡先や写真、広告識別子、端末の識別子を取得しません。カメラは使いません。お問い合わせフォームに返信用メールアドレスを入力した場合は、そのアドレスを受け取ります。</p>
 <h3>歩数（ヘルスケア）</h3>
@@ -154,7 +155,19 @@
 <p>ウィジェットの表示用に、作品名、工事の歩数と目標、画像をアプリとウィジェットの端末内の共有領域（App Group）に保存します。バックグラウンドで読み取った歩数の推移は端末内の設定領域（UserDefaults）に保存します。</p>
 <p>通知を許可すると、完成が近いときや完成したときに端末内で通知します。プッシュ通知は使いません。通知を許可しなくても工事は進みます。</p>
 <h3>購入</h3>
-<p>購入機能を提供する版では、作品セットを買い切りで提供します。購入の確認、復元、購入済みの作品の有効化には Apple の App Store と RevenueCat を使います。購入の管理には、RevenueCat が生成するアプリ利用者 ID、商品・取引・購入履歴、購入状態、アプリや OS などの技術情報を使います。購入管理用の ID は、使い方の記録用の番号とは別です。カード番号などの支払情報は本アプリでは受け取りません。使い方の記録の設定にかかわらず、購入の確認には通信が必要です。</p>
+<p>購入機能を提供する版では、作品セットを買い切りで提供します。購入の確認、復元、購入済みの作品の有効化には Apple の App Store と RevenueCat を使います。購入の管理には、RevenueCat が生成するアプリ利用者 ID、商品・取引・購入履歴、購入状態、アプリや OS などの技術情報を使います。購入管理用の ID は、使い方の記録用の番号とは別です。「つくる」を使うと、この ID を「つくる」の利用者の番号にそろえます。カード番号などの支払情報は本アプリでは受け取りません。使い方の記録の設定にかかわらず、購入の確認には通信が必要です。</p>
+<h3>「つくる」（AI 注文）で扱う情報</h3>
+<p>「つくる」を使うと、次の情報を扱います。使わない場合は扱いません。</p>
+<ul>
+<li><strong>利用者の番号と秘密</strong>：「つくる」を初めて開いた時か、枠を買う時に、端末の中で作ります（ランダムな番号です。名前やメールアドレスとは結び付きません）。端末のキーチェーンと iCloud（キーと値の保存）に保存し、同じ Apple ID の別の端末や入れ直しの後でも同じ利用者として使えるようにします。Miniwander のサーバーには番号と、秘密を変換した値（ハッシュ）だけを保存します。</li>
+<li><strong>注文の内容</strong>：選んだ種類（中の様子・可愛らしいお家）と、書いた一文。作れるかの確認と制作のために、Miniwander のサーバー（Cloudflare 上で動いています）と OpenAI に送ります。OpenAI へは保存しない設定（store: false）で送ります。</li>
+<li><strong>注文の記録</strong>：注文の番号・状態・受け付けた日時・枠の使用と返却・できた作品のデータ。作品は持ち主だけが受け取れます。品質の改善と問い合わせへの対応のため、注文ごとに、作れたか・かかった時間・費用・作れなかった時の段階と原因の区分を記録します。作り手（AI）に送った途中の中身や画像は記録しません。</li>
+<li><strong>購入の記録</strong>：枠の購入は App Store で行い、RevenueCat を通して確かめます。当方には、App Store の取引番号・商品・購入の環境（本番か試験か）・返金の有無を保存します。支払いの情報（カードなど）は当方には届きません。RevenueCat の利用者番号は、上の利用者の番号と同じにします。</li>
+<li><strong>問い合わせ</strong>：届いた作品の「問題を知らせる」から送ると、注文の番号が本文に入ります（送る前に消せます）。</li>
+</ul>
+<p>一文には、名前・住所・連絡先など、個人が分かることを書かないでください。</p>
+<p><strong>保存の期間</strong>：注文の文と作品は、受け取り直せるように「つくる」を提供している間保存します。購入の記録は、会計の記録として7年保存します。消してほしい時は、アプリの「設定 → お問い合わせ」または support@hakumai-studio.com へ連絡してください。利用者の番号ごとに、注文の記録と作品を消します（購入の記録は、法令で必要な期間は残します）。</p>
+<p><strong>第三者サービス</strong>：「つくる」では、サーバーと作品の保管に Cloudflare、作れるかの確認と制作に OpenAI、購入の確かめに RevenueCat を使います。これらのサービスで処理される情報は、それぞれのプライバシーポリシーに従います（<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>・<a href="https://openai.com/policies/privacy-policy/">OpenAI</a>・<a href="https://www.revenuecat.com/privacy">RevenueCat</a>）。</p>
 <h3>お問い合わせフォーム</h3>
 <p>フォームから送信すると、分類、本文、任意の返信用メールアドレス、お問い合わせごとの番号、アプリの版、プラットフォーム、言語、起動ごとの送信用番号、送信日時、OS の版を当社の Google Apps Script に送ります。返信と不具合の調査に使います。歩数、作品の保存内容、使い方の記録用の番号は自動で添付しません。本文に不要な健康情報や個人情報は書かないでください。</p>
 <p>届いた内容は当社の Google スプレッドシートに記録し、support@hakumai-studio.com に通知します。送信は任意です。メールで直接お問い合わせいただくこともできます。その場合は利用者のメールサービスを使います。</p>
@@ -163,23 +176,25 @@
 <li>歩数による工事の進行、カレンダーやウィジェットの表示、工事のお知らせ</li>
 <li>作品の配信、集めた作品・進み具合・設定の保存、版の確認とアプリ内のお知らせの表示</li>
 <li>購入機能を提供する場合の購入の処理、購入内容の付与、購入の復元</li>
+<li>「つくる」の注文の確認・制作・お届け、注文枠の付与と返却</li>
 <li>お問い合わせへの回答、不具合の修正、使い方の記録によるアプリの改善</li>
 </ul>
 <h3>事業者情報（データ管理者）</h3>
 <p>本アプリの提供事業者およびデータ管理者は次のとおりです。</p>
 <p>事業者名：Hakumai Studio<br>所在地：〒103-0026 東京都中央区日本橋兜町 17-2 兜町第 6 葉山ビル 4F<br>連絡先：support@hakumai-studio.com</p>
 <h3>処理の法的根拠（EEA・英国の利用者向け）</h3>
-<p>購入の処理・復元は契約の履行に基づきます。お問い合わせ対応と必要最小限の使い方の記録による改善は、当社の正当な利益に基づきます。ただし利用者の権利・自由が優先する場合はこの根拠を使いません。使い方の記録は設定で停止でき、処理への異議は連絡先で受け付けます。歩数の読み取りには利用者の同意（端末の許可）が必要です。歩数を当社は受け取りません。</p>
+<p>購入の処理・復元と、「つくる」の注文の確認・制作・お届けは、契約の履行に基づきます。お問い合わせ対応と必要最小限の使い方の記録による改善は、当社の正当な利益に基づきます。ただし利用者の権利・自由が優先する場合はこの根拠を使いません。使い方の記録は設定で停止でき、処理への異議は連絡先で受け付けます。歩数の読み取りには利用者の同意（端末の許可）が必要です。歩数を当社は受け取りません。</p>
 <h3>第三者サービス</h3>
-<p>歩数の読み取りには Apple の HealthKit、作品の配信には Cloudflare R2、お問い合わせと使い方の記録の受け取りには Google（Google Apps Script・Google スプレッドシート・Gmail）を使います。購入機能を提供する版では、Apple の App Store と RevenueCat を使います。これらのサービスで処理される情報は、それぞれのプライバシーポリシーに従います。</p>
+<p>歩数の読み取りには Apple の HealthKit、作品の配信には Cloudflare R2、お問い合わせと使い方の記録の受け取りには Google（Google Apps Script・Google スプレッドシート・Gmail）を使います。購入機能を提供する版では、Apple の App Store と RevenueCat を使います。「つくる」では、作れるかの確認と制作に OpenAI を使います。これらのサービスで処理される情報は、それぞれのプライバシーポリシーに従います。</p>
 <ul>
 <li>Apple：<a href="https://www.apple.com/legal/privacy/">プライバシーポリシー</a></li>
 <li>Google：<a href="https://policies.google.com/privacy">プライバシーポリシー</a></li>
 <li>RevenueCat（購入機能を提供する場合）：<a href="https://www.revenuecat.com/privacy">プライバシーポリシー</a></li>
 <li>Cloudflare：<a href="https://www.cloudflare.com/privacypolicy/">プライバシーポリシー</a></li>
+<li>OpenAI（「つくる」）：<a href="https://openai.com/policies/privacy-policy/">プライバシーポリシー</a></li>
 </ul>
 <h3>データの保存期間</h3>
-<p>端末内のアプリデータは、アプリを削除するまで保存します。工事の進み具合、集めた作品、設定は localStorage に保存します。アプリ独自の iCloud 同期はありません。アプリのデータは、OS の通常のバックアップに含まれることがあります。ヘルスケアにある元の歩数データは、本アプリを削除しても消えません。購入機能を提供する場合、Apple と RevenueCat は購入の確認・復元のため、各社の方針に従って購入記録を保管します。お問い合わせは必要がなくなったら削除します。使い方の記録と通信ログの具体的な保存期間・削除については、上記の連絡先へお問い合わせください。</p>
+<p>端末内のアプリデータは、アプリを削除するまで保存します。工事の進み具合、集めた作品、設定は localStorage に保存します。「つくる」の利用者の番号を除き、アプリ独自の iCloud 同期はありません。アプリのデータは、OS の通常のバックアップに含まれることがあります。ヘルスケアにある元の歩数データは、本アプリを削除しても消えません。購入機能を提供する場合、Apple と RevenueCat は購入の確認・復元のため、各社の方針に従って購入記録を保管します。お問い合わせは必要がなくなったら削除します。使い方の記録と通信ログの具体的な保存期間・削除については、上記の連絡先へお問い合わせください。</p>
 <h3>停止と削除</h3>
 <p>歩数の読み取りは、ヘルスケアの設定で許可を取り消すと止まります。使い方の記録の送信は、アプリの設定で停止できます。アプリを削除しても、すでに送信したお問い合わせや使い方の記録、購入管理先にある記録は自動では消えません。保存期間や削除については、アプリの「設定 → お問い合わせ」または support@hakumai-studio.com へご連絡ください。配信や通信を行うサービスは、IP アドレスなどの接続情報を処理することがあります。</p>
 <h3>お子さまのプライバシー</h3>
@@ -201,16 +216,18 @@
 <p>使い方の記録に、実際の歩数、氏名、メールアドレス、自由入力の文、端末 ID、広告 ID は含めません。利用者番号で同じインストールの出来事をまとめられます。「利用状況の送信」をオフにすると、新たな送信が止まり、送信待ちの記録を破棄します。すでに送信した記録はこの操作では削除されません。広告や他社のアプリ・サイトをまたぐ追跡には使いません。</p>
 <h3>改定の記録</h3>
 <p>2026年12月10日：初版を制定しました。</p>
+<p>2026年12月19日：「つくる」（AI 注文）で扱う情報を加えました。</p>
 </section>
 
 <section class="section" id="en" lang="en">
 <h2>English</h2>
-<p class="meta">Effective date: December 10, 2026</p>
+<p class="meta">Effective date: December 19, 2026</p>
 <p>Miniwander (the app) uses your steps to build small 3D scenes of real-world landmarks and imaginary places over time. The app has no accounts or ads. It does not track users across other companies’ apps or websites.</p>
 <h3>Information we collect and use</h3>
 <ul>
 <li>Construction progress, collected works, step history and settings are stored on your device. <strong>We do not send your actual step counts to our servers.</strong></li>
 <li>See “Purchases” below for the information handled in versions that offer purchases.</li>
+<li>If you use “Make”, see the “Make” (AI orders) section below.</li>
 </ul>
 <p>The app does not collect your name, location, device contacts or photos, advertising identifiers or device identifiers. It does not use the camera. If you enter a reply email address in the contact form, we receive it.</p>
 <h3>Step count (Apple Health)</h3>
@@ -230,7 +247,19 @@
 <p>For the widget, the app stores the work name, construction step count and goal, and an image in storage shared on the device between the app and widget (App Group). Background step readings over time are stored in the device’s app preferences (UserDefaults).</p>
 <p>If you allow notifications, the app shows local notifications when a work is nearly finished or complete. The app does not use push notifications. Construction continues if you decline notifications.</p>
 <h3>Purchases</h3>
-<p>Versions with in-app purchases offer sets of works as one-time purchases. We use Apple’s App Store and RevenueCat to verify and restore purchases and unlock purchased works. Purchase management uses a RevenueCat-generated app user ID, product and transaction information, purchase history and status, and technical information such as app and OS details. The purchase management ID is separate from the usage record ID. The app does not receive payment details such as card numbers. Purchase verification requires a network connection regardless of your usage record setting.</p>
+<p>Versions with in-app purchases offer sets of works as one-time purchases. We use Apple’s App Store and RevenueCat to verify and restore purchases and unlock purchased works. Purchase management uses a RevenueCat-generated app user ID, product and transaction information, purchase history and status, and technical information such as app and OS details. The purchase management ID is separate from the usage record ID. If you use “Make”, this ID is set to your “Make” user number. The app does not receive payment details such as card numbers. Purchase verification requires a network connection regardless of your usage record setting.</p>
+<h3>“Make” (AI orders)</h3>
+<p>If you use “Make”, we handle the following. If you do not use it, we do not.</p>
+<ul>
+<li><strong>User number and secret</strong>: created on your device when you first open “Make” or buy credits. It is random and not linked to your name or email. It is stored in your device keychain and iCloud (key-value storage) so the same Apple ID can use it after reinstalling or on a new device. The Miniwander server stores the number and a hash of the secret only.</li>
+<li><strong>Order content</strong>: the type you chose (Inside or Little house) and your one sentence. They are sent to the Miniwander server (running on Cloudflare) and to OpenAI to check and make your place. Requests to OpenAI are sent with storage turned off (store: false).</li>
+<li><strong>Order records</strong>: order number, status, time received, credit use and return, and the finished place data. Only you can download your places. To improve quality and answer enquiries, we record for each order whether it was made, how long it took, what it cost, and, if it failed, the stage and the type of cause. We do not record the content or images sent to the maker (AI) along the way.</li>
+<li><strong>Purchase records</strong>: credits are bought through the App Store and confirmed through RevenueCat. We store the App Store transaction ID, product, environment (production or test) and refund status. We do not receive payment details. Your RevenueCat user ID is the same as the user number above.</li>
+<li><strong>Reports</strong>: “Report a problem” on a finished place puts the order number into your message. You can delete it before sending.</li>
+</ul>
+<p>Do not include names, addresses, contact details or other personal information in your sentence.</p>
+<p><strong>Retention</strong>: order sentences and places are kept while “Make” is offered, so you can download them again. Purchase records are kept for 7 years as accounting records. To delete your data, contact us from Settings → Contact us or at support@hakumai-studio.com. We delete the order records and places for your user number (purchase records are kept as long as the law requires).</p>
+<p><strong>Third-party services</strong>: “Make” uses Cloudflare (server and storage), OpenAI (checking and making) and RevenueCat (confirming purchases). Information processed by these services follows their own privacy policies (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>, <a href="https://www.revenuecat.com/privacy">RevenueCat</a>).</p>
 <h3>Contact form</h3>
 <p>When you submit the form, it sends your category, message and optional reply email address to our Google Apps Script, along with a request ID, app version, platform, language, an ID for the current app session, the time sent and OS version. We use this information to reply and investigate problems. Step counts, saved works and the usage record ID are not attached automatically. Please leave unnecessary health or personal information out of your message.</p>
 <p>We record submissions in our Google Spreadsheet and send a notification to support@hakumai-studio.com. The form is optional. You can also contact us directly using your email service.</p>
@@ -239,23 +268,25 @@
 <li>Using steps for construction, showing the calendar and widget, and providing construction notifications</li>
 <li>Delivering works, saving collected works, progress and settings, checking the app version and displaying in-app notices</li>
 <li>Processing and restoring purchases and granting access to purchased content when purchases are offered</li>
+<li>Checking, making and delivering “Make” orders, and adding and returning credits</li>
 <li>Answering enquiries, fixing bugs and using usage records to improve the app</li>
 </ul>
 <h3>Operator (data controller)</h3>
 <p>The app is provided, and your data is controlled, by:</p>
 <p>Hakumai Studio<br>17-2 Nihonbashi Kabutocho, Kabutocho Dai-6 Hayama Bldg. 4F, Chuo-ku, Tokyo 103-0026, Japan<br>support@hakumai-studio.com</p>
 <h3>Legal bases (users in the EEA and the UK)</h3>
-<p>We process and restore purchases to perform our contract. We respond to enquiries and improve the app with limited usage records based on our legitimate interests, except where your rights and freedoms override those interests. You can turn off usage records in Settings and contact us to object to processing. Reading steps requires your consent through the device permission. We do not receive your step counts.</p>
+<p>We process and restore purchases, and check, make and deliver “Make” orders, to perform our contract. We respond to enquiries and improve the app with limited usage records based on our legitimate interests, except where your rights and freedoms override those interests. You can turn off usage records in Settings and contact us to object to processing. Reading steps requires your consent through the device permission. We do not receive your step counts.</p>
 <h3>Third-party services</h3>
-<p>We use Apple HealthKit to read step counts, Cloudflare R2 to deliver works, and Google (Google Apps Script, Google Sheets and Gmail) to receive enquiries and usage records. Versions that offer purchases use Apple’s App Store and RevenueCat. Information processed by these services is subject to their respective privacy policies.</p>
+<p>We use Apple HealthKit to read step counts, Cloudflare R2 to deliver works, and Google (Google Apps Script, Google Sheets and Gmail) to receive enquiries and usage records. Versions that offer purchases use Apple’s App Store and RevenueCat. “Make” uses OpenAI to check and make places. Information processed by these services is subject to their respective privacy policies.</p>
 <ul>
 <li>Apple: <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a></li>
 <li>Google: <a href="https://policies.google.com/privacy">Privacy Policy</a></li>
 <li>RevenueCat (when purchases are offered): <a href="https://www.revenuecat.com/privacy">Privacy Policy</a></li>
 <li>Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/">Privacy Policy</a></li>
+<li>OpenAI (“Make”): <a href="https://openai.com/policies/privacy-policy/">Privacy Policy</a></li>
 </ul>
 <h3>Data retention</h3>
-<p>On-device app data is stored until you delete the app. Construction progress, collected works and settings are stored in localStorage. The app does not sync its data through iCloud. App data may be included in regular OS backups. Deleting the app does not delete the original step data in Apple Health. Where purchases are offered, Apple and RevenueCat keep purchase records under their policies for verification and restoration. We delete enquiries when we no longer need them. Contact us using the details above about retention or deletion of usage records and connection logs.</p>
+<p>On-device app data is stored until you delete the app. Construction progress, collected works and settings are stored in localStorage. Apart from the “Make” user number, the app does not sync its data through iCloud. App data may be included in regular OS backups. Deleting the app does not delete the original step data in Apple Health. Where purchases are offered, Apple and RevenueCat keep purchase records under their policies for verification and restoration. We delete enquiries when we no longer need them. Contact us using the details above about retention or deletion of usage records and connection logs.</p>
 <h3>Controls and deletion</h3>
 <p>To stop the app from reading steps, withdraw permission in Health settings. You can stop sending usage records in the app’s Settings. Deleting the app does not automatically delete enquiries or usage records already sent, or records held by purchase services. For questions about retention or deletion, use Settings → Contact in the app or email support@hakumai-studio.com. Delivery and network services may process connection information such as IP addresses.</p>
 <h3>Children’s privacy</h3>
@@ -277,6 +308,7 @@
 <p>Usage records do not include actual step counts, names, email addresses, free text, device IDs or advertising IDs. The user ID lets us group events from the same installation. Turning off “Usage reporting” stops new sends and clears queued records. This does not delete records already sent. We do not use usage records for ads or to track you across other companies’ apps or websites.</p>
 <h3>Revision history</h3>
 <p>December 10, 2026: Initial version.</p>
+<p>December 19, 2026: Added the information handled by “Make” (AI orders).</p>
 </section>
 
 <footer>Miniwander · Hakumai Studio</footer>

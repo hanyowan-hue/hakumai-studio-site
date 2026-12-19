@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miniwander サポート / Support — Hakumai Studio</title>
+  <meta name="description" content="Miniwander のサポート。歩数、購入の復元、「つくる」(AI 注文)、データの引き継ぎ、お問い合わせ。Support and FAQs in Japanese and English.">
+  <link rel="canonical" href="https://hakumai-studio.com/miniwander/">
+  <meta name="theme-color" content="#2b2219">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #2b2219;
+      --muted: #6b5d4b;
+      --leaf: #8a2f22;
+      --paper: #f6f0e3;
+      --wash: #efe7d6;
+      --line: #d8cbb2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Segoe UI", sans-serif;
+      line-height: 1.75;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 0%, rgba(165, 128, 63, 0.18), transparent 32rem),
+        radial-gradient(circle at 85% 10%, rgba(90, 59, 38, 0.12), transparent 28rem),
+        #efe7d6;
+    }
+    main {
+      width: min(960px, calc(100% - 32px));
+      margin: 40px auto;
+      padding: clamp(24px, 5vw, 56px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(246, 240, 227, 0.95);
+      box-shadow: 0 24px 80px rgba(43, 34, 25, 0.14);
+      overflow-wrap: anywhere;
+    }
+    h1, h2, h3, h4 { line-height: 1.4; color: var(--ink); }
+    h1 { margin: 0 0 8px; font-size: clamp(32px, 6vw, 52px); line-height: 1.28; }
+    h2 { margin: 44px 0 14px; padding-top: 20px; border-top: 1px solid var(--line); font-size: clamp(22px, 3.8vw, 30px); }
+    h3 { margin: 32px 0 14px; font-size: 22px; }
+    h4 { margin: 24px 0 8px; font-size: 18px; }
+    p, ul { margin: 0 0 16px; }
+    ul { padding-left: 1.35em; }
+    a { color: var(--leaf); font-weight: 700; text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--leaf); outline-offset: 4px; }
+    .lead { margin: 12px 0 24px; color: var(--muted); font-size: 17px; }
+    .language-nav { display: flex; gap: 10px; flex-wrap: wrap; margin: 24px 0 34px; }
+    .language-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 15px; border: 1px solid var(--line); border-radius: 999px; background: var(--wash); text-decoration: none; }
+    section { scroll-margin-top: 24px; }
+    .contact { padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: #f1e9d8; }
+    .contact p:last-child { margin-bottom: 0; }
+    footer { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    @media (max-width: 480px) { main { margin: 16px auto; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Miniwander</h1>
+    <p class="lead">サポート / Support</p>
+    <nav class="language-nav" aria-label="言語 / Language">
+      <a href="#ja" lang="ja">日本語</a>
+      <a href="#en" lang="en">English</a>
+    </nav>
+  </header>
+
+  <section id="ja" lang="ja" aria-labelledby="ja-title">
+    <h2 id="ja-title">日本語</h2>
+    <p>Miniwander は、歩いた歩数で世界の名所や空想の世界の箱庭を少しずつ建てるアプリです。「つくる」では、一文で注文した箱庭を AI が作ります。</p>
+
+    <h3>よくある質問</h3>
+    <h4>歩数が増えない</h4>
+    <p>まず iPhone の「ヘルスケア」に歩数が記録されているか確かめてください。ヘルスケアの右上のプロフィール →「アプリ」→「Miniwander」で、歩数の読み取りを許可できます。アプリの「設定」→「歩数」からも端末の設定を開けます。</p>
+    <p>数えるのは、初めて作品を建て始めてからの歩数です。許可を確かめたら、アプリを開き直してください。iPad では、ヘルスケアの iCloud 同期で iPhone の歩数を使います。</p>
+
+    <h4>購入を復元する</h4>
+    <p>購入時と同じ Apple アカウントでサインインし、通信できる状態で、アプリの「設定」→「購入を復元」を押してください。パックの画面の「購入を復元」からも戻せます。</p>
+    <p>「つくる」の注文枠は使い切りのため、「購入を復元」では戻りません。残りの枠は iCloud で引き継ぎます(下の「データを新しい端末へ移す」)。</p>
+
+    <h4>「つくる」で作れなかった</h4>
+    <p>「作れるか確認する」で断られた時は、枠を使っていません。一文を書き直して、もう一度確認できます。</p>
+    <p>注文の後に作れなかった時は、使った1枠を戻します。注文の一覧に「作れませんでした」と「1枠を戻しました」が出ます。「書き直す」から、同じ種類で注文し直せます。</p>
+    <p>できた作品の出来ばえを理由にした作り直しや、枠の返却はしていません。詳しくは<a href="/terms/miniwander/#ja">利用規約</a>の第7条をご覧ください。</p>
+
+    <h4>注文した作品が届かない</h4>
+    <p>「つくる」の注文の一覧で、いまの状態を確かめてください。</p>
+    <ul>
+      <li>「順番待ち」：混み合っている時や、1日の制作の上限に達した時は、受け付けた順に待ってから作ります。</li>
+      <li>「作っています」「仕上げ中」：アプリを閉じても進みます。</li>
+      <li>「受け取り中」：通信できる場所でアプリを開いてください。</li>
+      <li>「制作済みです。追加の枠を使わず受け取り直せます」：「受け取り直す」を押してください。</li>
+    </ul>
+    <p>長い間変わらない時は、注文した一文と日時を書いて、お問い合わせください。</p>
+
+    <h4>データを新しい端末へ移す</h4>
+    <p>集めた作品、工事の進み具合、設定は端末の中に保存しています。アプリだけで別の端末へ移す機能はありません。iPhone 全体のバックアップから新しい iPhone に戻すと、一緒に移ることがあります。</p>
+    <p>「つくる」の残りの枠と注文は、同じ Apple アカウントで iCloud にサインインしていれば、新しい端末や入れ直しの後でも使えます。iCloud にサインインしていないと引き継げません。</p>
+    <p>買ったパックは「購入を復元」で戻せます。</p>
+
+    <h3>お問い合わせ</h3>
+    <div class="contact">
+      <p>アプリの「設定」→「お問い合わせ」から送れます。返信が必要な時は、返信用メールアドレスを入れてください。不具合の時は、起きたこと、操作の手順、端末の機種をお知らせください。</p>
+      <p>「つくる」でできた作品の問題は、作品の「問題を知らせる」から送ると、注文の番号が本文に入ります。</p>
+      <p>メールでも受け付けています。<br><a href="mailto:support@hakumai-studio.com">support@hakumai-studio.com</a></p>
+    </div>
+
+    <h3>プライバシーポリシーと利用規約</h3>
+    <p><a href="/privacy/miniwander/#ja">プライバシーポリシー</a> · <a href="/terms/miniwander/#ja">利用規約</a></p>
+  </section>
+
+  <section id="en" lang="en" aria-labelledby="en-title">
+    <h2 id="en-title">English</h2>
+    <p>Miniwander uses your steps to build small dioramas of world landmarks and imaginary places. With Make, AI builds a diorama from one sentence you order.</p>
+
+    <h3>Frequently asked questions</h3>
+    <h4>My steps are not increasing</h4>
+    <p>First, check that steps are recorded in Health on your iPhone. In Health, tap your profile picture at the top right → Apps → Miniwander and allow step reading. You can also open your device settings from Settings → Steps in the app.</p>
+    <p>Steps count from when you start your first build. Reopen the app after checking access. On iPad, Miniwander uses your iPhone steps through Health sync with iCloud.</p>
+
+    <h4>Restore purchases</h4>
+    <p>Sign in with the Apple Account used for the purchase, connect to the internet and open Settings → Restore purchases in the app. You can also use Restore purchases on a pack screen.</p>
+    <p>Make credits are consumable, so Restore purchases does not bring them back. Your remaining credits move with iCloud (see “Moving to a new device” below).</p>
+
+    <h4>Make could not make my place</h4>
+    <p>If the check turns your sentence down, no credit is used. Edit the sentence and check again.</p>
+    <p>If a place cannot be made after you order, the credit is returned. Your orders show “Could not make it” and “1 credit was returned.” Tap Edit sentence to order again with the same type.</p>
+    <p>We do not remake places or return credits because of how a finished place turns out. See section 7 of the <a href="/terms/miniwander/#en">Terms of Use</a>.</p>
+
+    <h4>My ordered place has not arrived</h4>
+    <p>Check the status in Your orders in Make.</p>
+    <ul>
+      <li>In line: when busy or when the daily limit is reached, orders wait in the order received.</li>
+      <li>Building or Finishing: this continues while the app is closed.</li>
+      <li>Receiving: open the app where you have a connection.</li>
+      <li>“It is made. You can receive it again without using another credit.”: tap Receive again.</li>
+    </ul>
+    <p>If the status does not change for a long time, contact us with your sentence and the date and time of the order.</p>
+
+    <h4>Moving to a new device</h4>
+    <p>Collected places, construction progress and settings are stored on your device. The app has no feature of its own to move them to another device. Restoring a full iPhone backup to a new iPhone may bring them along.</p>
+    <p>Your remaining Make credits and orders stay available on a new device or after reinstalling if you are signed in to iCloud with the same Apple Account. They cannot be moved without iCloud.</p>
+    <p>Purchased packs come back with Restore purchases.</p>
+
+    <h3>Contact us</h3>
+    <div class="contact">
+      <p>Open Settings → Contact us in the app. Enter a reply email address if you need a reply. For a bug, describe what happened, the steps you took and your device model.</p>
+      <p>For a problem with a place made in Make, use Report a problem on that place. The order number is added to your message.</p>
+      <p>You can also email us.<br><a href="mailto:support@hakumai-studio.com">support@hakumai-studio.com</a></p>
+    </div>
+
+    <h3>Privacy Policy and Terms of Use</h3>
+    <p><a href="/privacy/miniwander/#en">Privacy Policy</a> · <a href="/terms/miniwander/#en">Terms of Use</a></p>
+  </section>
+
+  <footer>Miniwander · <a href="/">Hakumai Studio</a> · <a href="/privacy/miniwander/">プライバシーポリシー / Privacy Policy</a> · <a href="/terms/miniwander/">利用規約 / Terms of Use</a></footer>
+</main>
+</body>
+</html>
